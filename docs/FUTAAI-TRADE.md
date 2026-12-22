@@ -25,3 +25,5 @@ python tools/audit_futaai_trade.py /path/to/original-japanese-procyon.gba
 ```
 
 See the [sprite archive search and separate fan-design briefs](FUTAAI-SPRITES.md).
+
+The [April package audit](APRIL-PACKAGE.md) confirms the same unfinished records in the supplied Deneb patch.
