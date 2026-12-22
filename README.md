@@ -1,5 +1,14 @@
-# Pokémon Procyon restoration checkpoint
-2026-12-22. Private working checkpoint, not a new patch release. No ROM, emulator state, emulator binary, credentials, or personal emulator saves are included. The three battery saves are from the project's clean test campaign, not from the owner's personal game.
+# Pokémon Procyon Restoration
+
+## Project goal
+
+Restore as much of the unfinished Pokémon Procyon as the surviving game data and original Japanese references support. Recover unused areas, events, features, and Pokémon where there is evidence for them, and make the game playable from **New Game through a complete ending**.
+
+Keep the restoration as close to the original as possible. Use surviving sprites, tiles, and music, with no AI-generated graphics. Where original material is missing, clearly label any fan-made additions so players can tell what was recovered and what was created to finish the game.
+
+## Current checkpoint
+
+The December 22, 2026 checkpoint is a work in progress, not a finished game or a new patch release. No ROM, emulator state, emulator binary, credentials, or personal emulator saves are included. The three battery saves are from the project's clean test campaign, not from the owner's personal game.
 
 ## Rebuild and resume
 1. Keep the existing ROM and saves unchanged. Supply the **exact Raizen English Procyon ROM** (CRC32 `6D6CDFAD`) separately.
