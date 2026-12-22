@@ -1,0 +1,14 @@
+*.gba
+*.gb
+*.gbc
+*.rom
+*.state
+*.ss*
+*.sav
+!campaign/*.sav
+*.so
+*.dll
+*.dylib
+__pycache__/
+/local/
+/shore-tests/

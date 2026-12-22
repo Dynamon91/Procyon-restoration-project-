@@ -1,0 +1,33 @@
+POKÉMON PROCYON RESTORATION 0.20 — HISOKU DORFIN TRADE
+
+What's restored
+---------------
+In the single-person house at (27,22) in Hisoku City, the original April
+Japanese build trades your Perame for a male Dorfin nicknamed Runrun,
+holding an Oran Berry. The OT is Noritaka (50298). The base English build
+incorrectly asks for Ralts and offers Seedot. This patch restores the
+original species, nickname, trainer, trade data, and item in English.
+The received Pokémon keeps the level of the Perame you offer.
+
+Use a spare Perame: the trade is permanent and can only be done once.
+You can fish up a Perame with the Old Rod on Route 606 before the Fire
+Gym. The native house and its graphics were not changed. The new English
+dialogue is a translation, not a quotation from the Japanese ROM.
+
+Installation
+------------
+This BPS is cumulative. Apply it to a fresh Raizen English Procyon ROM
+with CRC32 6D6CDFAD, not to the Japanese beta, clean FireRed, or an earlier
+restoration. The resulting ROM should have CRC32 E92E8D83.
+Make an in-game save indoors, close the emulator, and back up your
+battery save. Load a renamed copy of that save with the new ROM. Do not
+carry over an emulator save state. No ROM or save is included here.
+
+Verified in mGBA on a disposable copy of a clean playthrough save:
+the trader rejected Ralts, swapped out the selected Perame for the
+correct Dorfin, gave the Oran Berry, and remained completed after a full
+restart. The original clean save was not traded. No battle balance,
+sprites, palettes, layouts, or music changed. The separate start-to-end
+restoration playthrough is still unfinished.
+
+Original guide: https://w.atwiki.jp/altair1/pages/672.html
