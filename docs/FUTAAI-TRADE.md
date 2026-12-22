@@ -23,3 +23,5 @@ To repeat the read-only record check with your own exact April Japanese ROM:
 ```sh
 python tools/audit_futaai_trade.py /path/to/original-japanese-procyon.gba
 ```
+
+See the [sprite archive search and separate fan-design briefs](FUTAAI-SPRITES.md).
