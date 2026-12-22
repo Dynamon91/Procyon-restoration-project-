@@ -14,8 +14,14 @@ This verifies the encounter itself, **not** the complete intended route to the S
 - `campaign/fresh-v020-native-shoubuna-pikachu40.sav`: the same Pikachu, raised at the original Route 614 Day Care, withdrawn, and [cold-verified in the party at level 40](route614-pikachu40.png). The [original Japanese Pikachu data](https://w.atwiki.jp/altair1/pages/705.html) lists Surf at level 40.
 - `campaign/fresh-v020-native-shoubuna-shretainer.sav`: a parallel test save, not merged into the level-40 run. The native Route 609 Shretainer was caught and [cold-verified in Kokutan’s PC holding a Big Mushroom](route609-big-mushroom.png). The [Japanese held-item list](https://w.atwiki.jp/altair1/pages/679.html) corroborates the species’ mushroom drop.
 
+## Verified: the original Futaai trade works
+
+Starting from the ordinary Shretainer checkpoint, I moved its Big Mushroom from the PC to the Bag. A Shivermin caught on Route 612 with **Compound Eyes** then led the party on Route 609. On this run a second Shretainer holding a Big Mushroom appeared after 42 encounters; that is one run, not a guaranteed count. The English build's wild held-item routine raises the rare slot from roughly 5% to 20% for a living Compound Eyes lead, conditional on encountering the right species. The original Japanese build also has the Compound Eyes branch.
+
+The [original Futaai trader took two Big Mushrooms and gave one Balm Mushroom](futaai-balm-trade.png). It was [still in the Items pocket after restarting mGBA](futaai-balm-cold.png). The ordinary checkpoint is `campaign/fresh-v020-native-shoubuna-balm.sav`: leave the Futaai Pokémon Center to continue; Pikachu is still in the Route 614 Day Care on this checkpoint. No save data was merged or edited.
+
 ## Still to verify through normal play
 
-Bring two Big Mushrooms to the original Futaai trader, trade them for one Balm Mushroom, and have the native Ryokuo tutor teach the trained Pikachu Surf on the ordinary branch. Then repeat the Arazome catch without the temporary cost change. The existing audited saves are alternatives, not progression to apply over each other.
+Take an ordinary save with both prerequisites to Ryokuo, have the tutor teach Pikachu Surf, and repeat the Arazome catch without the temporary cost change.
 
 The v0.20 release and the finished playthrough remain unchanged. An optional [Futaai dialogue preview](../previews/futaai-hint/) corrects the trader’s obsolete species name without changing the trade, encounter tables, or graphics. It is unrelated to the temporary laboratory cost change.
