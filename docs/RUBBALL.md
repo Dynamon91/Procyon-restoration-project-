@@ -2,6 +2,8 @@
 
 **Verified:** The existing Rock Smash encounter in Kokutan works. **Not verified:** Any ordinary way to obtain Rock Smash in this release. The v0.13 hiker encounter remains a separate, fan-made access route.
 
+A separate [Kokutan HM06 preview](../previews/kokutan-hm06/) adds a clearly labeled fan-made handoff after Capella. It is not part of v0.20.
+
 ## Original encounter
 
 The April 2018 Japanese beta and the Raizen English base contain Rubball in Rock Smash tables for Kokutan, Routes 613–614, and Soul Mountain. Kokutan includes levels 16–45 across its Rubball slots. The test used Kokutan's original rock at (24,17), approached from the south. The other Kokutan rock at (42,11) and the other maps are data findings, not gameplay tests.
