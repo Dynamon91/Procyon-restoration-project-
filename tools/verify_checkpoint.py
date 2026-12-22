@@ -9,8 +9,8 @@ import sys
 from build import TARGET_SHA256
 
 ROOT = Path(__file__).resolve().parents[1]
-SAVE = ROOT / "campaign" / "fresh-v020-main-rokusho-dragon-cleared.sav"
-SAVE_HASH = "6868839417bf292dd9c8dba435e51b5adab9a2714e141a17b9dc1771675413a7"
+SAVE = ROOT / "campaign" / "fresh-v020-main-rokusho-finale-cleared.sav"
+SAVE_HASH = "0485ef55a92cdd559e8112b4704c01d51e960f03f0a219ae964ad467ce14c8b3"
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("rom", type=Path)
@@ -21,8 +21,10 @@ def main():
         if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
             ap.error(f"unexpected SHA-256 for {path.name}")
     seq = [{"run": 64}, {"key": "A", "repeat": 16, "wait": 22}, {"run": 220},
-           {"expect": [13,11,47,0]}, {"tap": "S", "wait": 90},
-           {"tap": "R", "wait": 90}, {"tap": "A", "wait": 170}]
+           {"expect": [5,7,47,4]}, {"tap": "U", "wait": 5},
+           {"tap": "A", "wait": 170}, {"run": 600},
+           {"tap": "A", "wait": 170}, {"run": 600},
+           {"tap": "A", "wait": 170}, {"run": 600}]
     names = ("SAVE", "SAVERAM", "FROM")
     en = {k:v for k,v in os.environ.items() if k not in names}
     en.update(ROM=str(args.rom.resolve()), MGBACORE=str(args.core.resolve()),

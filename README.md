@@ -8,17 +8,17 @@ Keep the restoration as close to the original as possible. Use surviving sprites
 
 ## Current checkpoint
 
-The December 22, 2026 checkpoint clears the Dragon Trial on the same campaign that started from New Game. It is a work in progress, not a finished game or a new patch release. No ROM, emulator state, emulator binary, credentials, or personal emulator saves are included. The battery saves are from the project's clean test campaign, not from the owner's personal game.
+On December 22, 2026, the v0.20 test campaign reached [“Champion of Rokusho / THE END”](docs/the-end.png) in one continuous run from New Game. The Records Room still recognized the win after restarting mGBA, and the guide returned the player to the lobby. This verifies the existing fan-made ending, not a recovered original ending or a new patch release. No ROM, emulator state, emulator binary, credentials, or personal emulator saves are included.
 
 ## Rebuild and resume
 1. Keep the existing ROM and saves unchanged. Supply the **exact Raizen English Procyon ROM** (CRC32 `6D6CDFAD`) separately.
 2. Run `python tools/build.py /path/to/raizen.gba /path/to/new/procyon-v020.gba`, or apply `release/Procyon-v0.20.bps` with a BPS patcher. Apply it only to Raizen English, **not** to the Japanese beta, clean FireRed, or a previous continuation release. Alternatively, `tools/build.py` accepts a separate clean FireRed English Rev0 ROM with `--raizen /path/to/original-raizen.bps`.
-3. With the emulator closed, copy `campaign/fresh-v020-main-rokusho-dragon-cleared.sav` to the emulator's save folder, with the same basename as your new ROM. Copy rather than move it. Choose Continue. Expect Rokusho's lobby, seven badges, the Ground, Frost, Steel, and Dragon Trials cleared, and the Champion room available. The Champion battle and the fan-made ending have **not** been cleared in this continuous run.
+3. With the emulator closed, copy `campaign/fresh-v020-main-rokusho-finale-cleared.sav` to the emulator’s save folder and give it the same basename as your rebuilt ROM. Choose Continue, then speak to the attendant in the Records Room to confirm the Champion title. To replay the final battle, use `campaign/fresh-v020-main-rokusho-dragon-cleared.sav` instead.
 4. To reproduce the cold check with Python 3, Pillow, and a compatible Linux x86-64 mGBA libretro core: `python tools/verify_checkpoint.py procyon-v020.gba /path/to/mgba_libretro.so cold.png`. The output is a screenshot and the source save remains untouched.
 
 ## What is here
 - Byte-exact v0.20 cumulative release, the archived source for the v0.20 trade change, and earlier editable v0.5/v0.6 scripts for reference.
-- Known-good save checkpoints before leaving the original six-badge story, after the Ground Trial, after the Shrine gift, and after the Frost, Steel, and Dragon Trials. These are separate stages, not patches to apply over each other.
+- Known-good save checkpoints before leaving the original six-badge story, after the Ground Trial, after the Shrine gift, and after the Frost, Steel, and Dragon Trials, and after the ending. These are separate stages, not patches to apply over each other.
 - Source/evidence notes in `docs/RESTORATION.md`; `docs/checkpoint-verified.png` is an emulator capture, not generated art.
 - The archived v0.20 incremental trade builder is preserved as written and needs the preceding v0.19 build and its original build-tree dependencies. The reproducible **current build** is the cumulative BPS path above; earlier intermediate releases are not required to resume or build on v0.20.
 
