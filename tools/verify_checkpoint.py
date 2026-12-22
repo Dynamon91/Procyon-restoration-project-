@@ -9,8 +9,8 @@ import sys
 from build import TARGET_SHA256
 
 ROOT = Path(__file__).resolve().parents[1]
-SAVE = ROOT / "campaign" / "fresh-v020-main-rokusho-frost-cleared.sav"
-SAVE_HASH = "7426fb576b6b8bbd1bb0014382b88d06c8c0e4af6bfddac7fefc77b37f98fdd3"
+SAVE = ROOT / "campaign" / "fresh-v020-main-rokusho-steel-cleared.sav"
+SAVE_HASH = "93bf19383491daa80f1607148594b3a87bc3fda5c118d245a25744660f8d469a"
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("rom", type=Path)
