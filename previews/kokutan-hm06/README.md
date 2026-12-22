@@ -8,6 +8,8 @@ This is a **fan-made HM06 handoff**, not a recovered developer event. The rock, 
 2. After earning the **Capella Badge** in Urumi, talk to the existing traveler in **northwest Kokutan**, just above the sports court. He is the person who says he came from Ryokuo City over Soul Mountain. He still says his original lines, then offers the spare HM06. Before Capella, he has only his original dialogue. You can say no and come back; he doesn't offer another while you have it.
 3. Teach **Rock Smash** from the TM Case to a compatible Pokémon. Cocrogue works. Try the rock south of the item ball beside the building in Kokutan; stand below it and press A. Breaking a rock may start a wild battle. Rubball is not guaranteed. Re-enter the area to try the rock again.
 
+**Story order:** Wait until the game takes you to Futaai before following [the west Route 614 shortcut into Sango](../../docs/ROUTE614-WEST.md). The optional HM06 can otherwise let you reach Sango and use its v0.20 ferry to Futaai early.
+
 There are stock donor scripts among the engine's inherited data, including an unreferenced Rock Smash NPC, but no normal donor in Procyon's playable maps was verified. The optional handoff deliberately doesn't change the existing Timer Ball, Kokutan collector, or separately added v0.13 hiker encounter. See [the original encounter audit](../../docs/RUBBALL.md).
 
 ## Verified in mGBA
