@@ -7,6 +7,7 @@ Use the Dragon-cleared save at Rokusho lobby (13,11). The nurse is one square no
 
 ## Original content leads
 - Futaai's Team Cosmo dialogue refers to a legendary their boss is pursuing; the Futaai Center independently describes an unnamed Pokémon sealed under Phantom Shrine after it rampaged across Setoguni. The Japanese intro's purple opponent of Melraiz has no verified name, legendary identity, or associated catch script. The Shrine's existing Grieflame gift is fan-made access to a native species, not that legendary.
+- [Original Shoubuna encounter audit](SHOUBUNA.md): caught and cold-verified the Safari Pikachu needed for the native tutor route. The Arazome capture itself remains unverified.
 - Matching native Shoubuna Surf records survive at Arazome and Route 609. The best dry approach to a gameplay check is Arazome (37,17) facing north after teaching Surf through the native Pikachu tutor and receiving the restored Voltage field permission. Native Shoubuna/Zebatoru fishing records also survive; the exact Super Rod giver looks unlinked, so do not set global progression flags to reach it.
 - Native Rubball Rock Smash records and breakable rocks survive in Soul Mountain/Kokutan/Routes 613–614. HM06 access is not verified. Sealkie/Selody retain native sprites and level-35 evolution, but original wild access is not demonstrated. Pressie is a native Taisha opponent; the detached Surf record matches Vega, not a verified Procyon area.
 - Japanese developer progress log: https://w.atwiki.jp/altair1/pages/180.html
