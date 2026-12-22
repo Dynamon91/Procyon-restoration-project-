@@ -1,0 +1,16 @@
+# Pokémon Procyon restoration checkpoint
+2026-12-22. Private working checkpoint, not a new patch release. No ROM, emulator state, emulator binary, credentials, or personal emulator saves are included. The three battery saves are from the project's clean test campaign, not from the owner's personal game.
+
+## Rebuild and resume
+1. Keep the existing ROM and saves unchanged. Supply the **exact Raizen English Procyon ROM** (CRC32 `6D6CDFAD`) separately.
+2. Run `python tools/build.py /path/to/raizen.gba /path/to/new/procyon-v020.gba`, or apply `release/Procyon-v0.20.bps` with a BPS patcher. Apply it only to Raizen English, **not** to the Japanese beta, clean FireRed, or a previous continuation release. Alternatively, `tools/build.py` accepts a separate clean FireRed English Rev0 ROM with `--raizen /path/to/original-raizen.bps`.
+3. With the emulator closed, copy `campaign/fresh-v020-main-rokusho-grieflame36.sav` to the emulator's save folder, with the same basename as your new ROM. Copy rather than move it. Choose Continue. Expect Rokusho's lobby, seven badges, the Ground Trial cleared, and a level 36 Fire/Ghost Grieflame ready for Frost. Frost, Steel, Dragon and the fan-made ending have **not** been cleared in this continuous run.
+4. To reproduce the cold check with Python 3, Pillow, and a compatible Linux x86-64 mGBA libretro core: `python tools/verify_checkpoint.py procyon-v020.gba /path/to/mgba_libretro.so cold.png`. The output is a screenshot and the source save remains untouched.
+
+## What is here
+- Byte-exact v0.20 cumulative release, the archived source for the v0.20 trade change, and earlier editable v0.5/v0.6 scripts for reference.
+- Known-good save checkpoints before leaving the original six-badge story, after Ground Trial, and after the Shrine gift. These are separate stages, not patches to apply over each other.
+- Source/evidence notes in `docs/RESTORATION.md`; `docs/checkpoint-verified.png` is an emulator capture, not generated art.
+- The archived v0.20 incremental trade builder is preserved as written and needs the preceding v0.19 build and its original build-tree dependencies. The reproducible **current build** is the cumulative BPS path above; earlier intermediate releases are not required to resume or build on v0.20.
+
+For a new change, derive another ROM/patch from a copy, preserve this baseline and the clean campaign, keep original graphics, label fan-made content, and use in-game saves across releases.
