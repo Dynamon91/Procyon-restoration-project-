@@ -1,0 +1,70 @@
+{
+  "rom": "Test_02.private.gba",
+  "core": "mGBA 0.10.5",
+  "inputs": [
+    {
+      "phase": "new game",
+      "seq": "600 900 1:START 100 1:START 90 12:START 120 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 30",
+      "expected": "4:1 at (6,4)"
+    },
+    {
+      "phase": "enter shrine",
+      "seq": "90:L 8 40:U 8 20:R 180 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 33:R 8 95:D 8 16:R 12 12:D 150",
+      "expected": "1:59 at (7,32), full light"
+    },
+    {
+      "phase": "main hall and blocked wall attempt",
+      "seq": "300:U 10",
+      "expected": "1:59 at (7,16)"
+    },
+    {
+      "phase": "east",
+      "seq": "8:D 20 240:R 12",
+      "expected": "1:59 at (20,17)"
+    },
+    {
+      "phase": "door",
+      "seq": "260:U 12",
+      "expected": "1:59 at (20,4)"
+    },
+    {
+      "phase": "item room",
+      "seq": "8:R 20 40:U 120",
+      "expected": "1:60 at (7,7)"
+    },
+    {
+      "phase": "explore",
+      "seq": "40:U 20 40:R 20",
+      "expected": "1:60 at (9,4)"
+    },
+    {
+      "phase": "return to main",
+      "seq": "24:L 18 8:L 20 90:D 120",
+      "expected": "1:59 at (21,3)"
+    },
+    {
+      "phase": "heading south",
+      "seq": "8:D 20 8:L 20 300:D 12 24:L 12 300:D 12 192:L 18",
+      "expected": "1:59 at (7,19)"
+    },
+    {
+      "phase": "town exit",
+      "seq": "260:D 120",
+      "expected": "3:0 at (17,15)"
+    }
+  ],
+  "fresh_save_branch": {
+    "from": "explore",
+    "seq": "8:START 40 8:R 12 8:R 12 8:A 90 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 500",
+    "expected": "131072-byte battery with 14 valid section signatures in slot 1"
+  },
+  "cold_continue": {
+    "new_core_and_import_battery": true,
+    "seq": "1600 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:A 240",
+    "expected": "1:60 at (9,4), exact frame match"
+  },
+  "cold_return": {
+    "seq": "24:L 18 8:L 20 90:D 120",
+    "expected": "1:59 at (21,3)"
+  }
+}

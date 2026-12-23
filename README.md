@@ -23,3 +23,7 @@ On December 22, 2026, the v0.20 test campaign reached [“Champion of Rokusho / 
 - The archived v0.20 incremental trade builder is preserved as written and needs the preceding v0.19 build and its original build-tree dependencies. The reproducible **current build** is the cumulative BPS path above; earlier intermediate releases are not required to resume or build on v0.20.
 
 For a new change, derive another ROM/patch from a copy, preserve this baseline and the clean campaign, keep original graphics, label fan-made content, and use in-game saves across releases.
+
+## Separate Japanese Phantom Shrine experiment (Test 02)
+
+The [Phantom Shrine test checkpoint](experiments/phantom-shrine/README.md) preserves the evidence-guided 2019 room reconstruction, exact Test 02 BPS, source/assets, gameplay screenshots and verified mGBA replay. The test targets **Japanese Procyon 2018-04-01 only**. It is not a continuation of v0.20 and has not been merged into the English campaign. Original ROMs, original private media, saves and state files are excluded.
