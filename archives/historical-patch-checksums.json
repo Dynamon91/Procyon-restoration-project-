@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-23",
+  "note": "Full third-party archives kept privately; this public index contains metadata/checksums only. Original 2018-04-01 distribution patch was not available; the Japanese ROM is not a patch and is not included.",
+  "historical_archives": [
+    {
+      "name": "180223PD.zip",
+      "size": 9289188,
+      "sha256": "679a1ff02d783332c5e5d78bb366074a32215169d73695ddd7a92021461efd54",
+      "storage": "private owner archive; original release forbids redistribution",
+      "members": [
+        {
+          "name": "180223PD/2018年2月23日版デネブ.bps",
+          "size": 4926592,
+          "sha256": "d4d899a56c249f35b9f428718bc76a951ae88fa64ea4f7a0e5f21bc438293fc9",
+          "source_crc32": "3B2056E9",
+          "target_crc32": "97327B86",
+          "patch_crc32": "439FB529"
+        },
+        {
+          "name": "180223PD/2018年2月23日版プロキオン.bps",
+          "size": 4926678,
+          "sha256": "85ecb422ead52e57affbcbed2c71fee4b7acf9d21dcc84d879b270a75425dbe8",
+          "source_crc32": "3B2056E9",
+          "target_crc32": "417C4003",
+          "patch_crc32": "85FF99AD"
+        },
+        {
+          "name": "180223PD/readme.txt",
+          "size": 11137,
+          "sha256": "42a1f1b3541611fc5caad6e6727937e38aa09c1842c917319faeec0cb3ac6a53"
+        },
+        {
+          "name": "180223PD/パッチ適用手順.pdf",
+          "size": 174068,
+          "sha256": "1aa88e5c0f2d9dc9e9a71324dfd2933ef7c2f052f7a2aee4df3f737f87be6375"
+        }
+      ]
+    },
+    {
+      "name": "180309PD.zip",
+      "size": 9289999,
+      "sha256": "fbe39db9877e8e740e6798e08f339244a19398646a0094ddcf942fa65f33efed",
+      "storage": "private owner archive; original release forbids redistribution",
+      "members": [
+        {
+          "name": "180309PD/2018年3月9日版デネブ.bps",
+          "size": 4926908,
+          "sha256": "00b49eb4fd4f4d3797e4870d3e65a9412647b9a7a2347d368b301596dde8f4b1",
+          "source_crc32": "3B2056E9",
+          "target_crc32": "E312B872",
+          "patch_crc32": "85EB5906"
+        },
+        {
+          "name": "180309PD/2018年3月9日版プロキオン.bps",
+          "size": 4926984,
+          "sha256": "86f4db57557d081d5b4a880cc575ca5fe72d79c07fbbb51b3aade1697bb43b43",
+          "source_crc32": "3B2056E9",
+          "target_crc32": "0E9CD9B3",
+          "patch_crc32": "8C7BA0F5"
+        },
+        {
+          "name": "180309PD/readme.txt",
+          "size": 11945,
+          "sha256": "eeacf904c2252ee6fe865ed3aacae31191f4f0bd5c5825c44e38915b9108233a"
+        },
+        {
+          "name": "180309PD/パッチ適用手順.pdf",
+          "size": 174068,
+          "sha256": "1aa88e5c0f2d9dc9e9a71324dfd2933ef7c2f052f7a2aee4df3f737f87be6375"
+        }
+      ]
+    },
+    {
+      "name": "procyon_english_expansion_patch_firered.rar",
+      "size": 18897548,
+      "sha256": "925f47ed1cd3d6dd747ce60461b14f377325edd59c57fd7dbccf081454374dea",
+      "storage": "private owner archive; third-party English base patch",
+      "members": [
+        {
+          "name": "procyon_english_expansion_patch_firered/procyon_english_expansion_firered.bps",
+          "size": 20087051,
+          "sha256": "a97b45a4e13434ce883c93cb2e54dc1f1ec0b51a83acd01ed036a1756d72dbbb",
+          "source_crc32": "DD88761C",
+          "target_crc32": "6D6CDFAD",
+          "patch_crc32": "619B3222"
+        },
+        {
+          "name": "procyon_english_expansion_patch_firered/checksums.txt",
+          "size": 475,
+          "sha256": "20d2703918f86164bd667037e71b984e2f0358b9030f273f863d3f32ca5b619e"
+        },
+        {
+          "name": "procyon_english_expansion_patch_firered/README.txt",
+          "size": 1839,
+          "sha256": "2fde2159e5f98c882eea99916d4669ab908c5788242799494b1a6853e174e176"
+        }
+      ]
+    }
+  ]
+}

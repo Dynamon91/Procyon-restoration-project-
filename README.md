@@ -27,3 +27,7 @@ For a new change, derive another ROM/patch from a copy, preserve this baseline a
 ## Separate Japanese Phantom Shrine experiment (Test 02)
 
 The [Phantom Shrine test checkpoint](experiments/phantom-shrine/README.md) preserves the evidence-guided 2019 room reconstruction, exact Test 02 BPS, source/assets, gameplay screenshots and verified mGBA replay. The test targets **Japanese Procyon 2018-04-01 only**. It is not a continuation of v0.20 and has not been merged into the English campaign. Original ROMs, original private media, saves and state files are excluded.
+
+## Historical patch archive
+
+[Preservation index](archives/README.md): original February and March 2018 Procyon/Deneb patch packages and the verified Raizen English base are retained privately (original developer readme prohibits redistribution). The superseded Shrine Test 01 is archived here alongside Test 02; existing English v0.20 and preview patches remain unchanged. Exact checksums and base compatibility are recorded.
