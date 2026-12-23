@@ -31,3 +31,7 @@ The [Phantom Shrine test checkpoint](experiments/phantom-shrine/README.md) prese
 ## Historical patch archive
 
 [Preservation index](archives/README.md): original February and March 2018 Procyon/Deneb patch packages and the verified Raizen English base are retained privately (original developer readme prohibits redistribution). The superseded Shrine Test 01 is archived here alongside Test 02; existing English v0.20 and preview patches remain unchanged. Exact checksums and base compatibility are recorded.
+
+### Phantom Shrine Test 03 (latest experiment)
+
+[Verified native Ataranine pickup](experiments/phantom-shrine/native-stage/rom-test-03/README.txt): item ID 62, original item ball/art/message, exactly one copy in the bag, no respawn across room returns or cold saves. Fresh Test 03 save required. Test 02 remains archived. The v0.20 English campaign is not changed.

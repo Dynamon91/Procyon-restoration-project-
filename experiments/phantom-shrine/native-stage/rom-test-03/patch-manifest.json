@@ -1,0 +1,205 @@
+{
+  "source_size": 33554432,
+  "source_crc32": "5DF0FDD0",
+  "source_sha1": "9245bb00cdea9b963910a3e1d4b9ae1a98c53921",
+  "target_crc32": "1C710CFD",
+  "patch_sha256": "5fea1013691c01bc7390e6a7f419e835a6c66fb4e4bb27f3b0c88ee3334189d7",
+  "allocation": {
+    "start": 23724032,
+    "end": 23783464,
+    "reserved_end": 23789568,
+    "verified_erased_ff": true,
+    "aligned_rom_pointer_hits_in_reserved_span": 0
+  },
+  "symbols": {
+    "primary_tiles": {
+      "offset": 23724032,
+      "length": 20480
+    },
+    "secondary_tiles": {
+      "offset": 23744512,
+      "length": 12288
+    },
+    "both_palette_banks": {
+      "offset": 23756800,
+      "length": 416
+    },
+    "primary_metatiles": {
+      "offset": 23757216,
+      "length": 10240
+    },
+    "secondary_metatiles": {
+      "offset": 23767456,
+      "length": 6144
+    },
+    "primary_attributes": {
+      "offset": 23773600,
+      "length": 2560
+    },
+    "secondary_attributes": {
+      "offset": 23776160,
+      "length": 1536
+    },
+    "primary_tileset": {
+      "offset": 23777696,
+      "length": 24
+    },
+    "secondary_tileset": {
+      "offset": 23777720,
+      "length": 24
+    },
+    "blocked_black_border": {
+      "offset": 23777744,
+      "length": 8
+    },
+    "empty_map_script": {
+      "offset": 23777752,
+      "length": 1
+    },
+    "ataranaine_pickup_script": {
+      "offset": 23777756,
+      "length": 13
+    },
+    "item_room_ataranaine_object": {
+      "offset": 23777772,
+      "length": 24
+    },
+    "main-hall_map_data": {
+      "offset": 23777796,
+      "length": 2660
+    },
+    "main-hall_warp_events": {
+      "offset": 23780456,
+      "length": 16
+    },
+    "main-hall_events": {
+      "offset": 23780472,
+      "length": 20
+    },
+    "main-hall_layout": {
+      "offset": 23780492,
+      "length": 28
+    },
+    "item-room_map_data": {
+      "offset": 23780520,
+      "length": 2888
+    },
+    "item-room_warp_events": {
+      "offset": 23783408,
+      "length": 8
+    },
+    "item-room_events": {
+      "offset": 23783416,
+      "length": 20
+    },
+    "item-room_layout": {
+      "offset": 23783436,
+      "length": 28
+    }
+  },
+  "changes": [
+    {
+      "name": "native_layout_table_143_144",
+      "offset": 3223156,
+      "length": 8,
+      "old_sha256": "d792cb205e043636f64510e358ba7eb19fc2e24e0506fc7492f264eb4873a34c",
+      "new_sha256": "40b3b0f4d86536bcd5bcd148ebbf9f963a8ccd3c526ae9b77f24c16f5dfd062a"
+    },
+    {
+      "name": "main-hall_header",
+      "offset": 3225912,
+      "length": 12,
+      "old_sha256": "e066b772543ceabafd9ad7de3c6649b51e0702bbe58b65cf67bf4b1315fece40",
+      "new_sha256": "15693651911eeb4feb58435524512f1a135853ef44cb78395bab097922aef257"
+    },
+    {
+      "name": "main-hall_clear_darkness",
+      "offset": 3225933,
+      "length": 1,
+      "old_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+      "new_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "name": "item-room_header",
+      "offset": 3225940,
+      "length": 12,
+      "old_sha256": "2e1b4a3f0dd72f39629c04309d5cd1bd761b93c68ff0f0cde823f4cf3a31926a",
+      "new_sha256": "e9e8434e9364d19c50b65ec074638ff12900430ed1a69d30fe76f2595f95a729"
+    },
+    {
+      "name": "item-room_clear_darkness",
+      "offset": 3225961,
+      "length": 1,
+      "old_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+      "new_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "name": "temporary_starter_house_exit",
+      "offset": 3237988,
+      "length": 8,
+      "old_sha256": "ab3271f9a44e2e8cf4ede8e5b8355624a821b960b388a6b01505d914e12ed36a",
+      "new_sha256": "78af71dbb0974e4acf09b02890adcec94b17ceddf2956e9f7a581e71ebf19ce8"
+    },
+    {
+      "name": "verified_ff_allocation",
+      "offset": 23724032,
+      "length": 59432,
+      "old_sha256": "de7d929e494f75b7dfeedcc12b88716f08ffaf4d983757a35dfb02183788fce3",
+      "new_sha256": "318b0fe336282f9357d8ddcf945168eca02c1c9514d717ca0cc86ddc54c0290a"
+    }
+  ],
+  "maps": [
+    {
+      "name": "main-hall",
+      "width": 38,
+      "height": 35,
+      "layout": 157998220,
+      "events": 157998200
+    },
+    {
+      "name": "item-room",
+      "width": 38,
+      "height": 38,
+      "layout": 158001164,
+      "events": 158001144
+    }
+  ],
+  "warp_notes": [
+    "starting home downstairs exit (4:0, warp1) to main (1:59, warp0)",
+    "main south exit returns to town (3:0, warp0)",
+    "main north exit to item room (1:60, warp0)",
+    "item south exit returns to main (1:59, warp1)"
+  ],
+  "item_event": {
+    "item_id": 62,
+    "original_record_offset": 17500592,
+    "name": "Ataranine",
+    "map": "1:60",
+    "coordinates": [
+      11,
+      4
+    ],
+    "object_flag": 488,
+    "flag_status": "test-only provisional, bounded native scan",
+    "object_graphics_id": 92
+  },
+  "verification": {
+    "native_source_apply": true,
+    "emulator_test": true,
+    "emulator": "mGBA 0.10.5 libretro Linux",
+    "fresh_new_game_route": true,
+    "item_ball_original_graphics": true,
+    "native_pickup_message": true,
+    "native_bag_quantity": 1,
+    "item_no_respawn_after_room_return": true,
+    "fresh_save_size": 131072,
+    "cold_continue": true,
+    "cold_bag_pixel_identical": true,
+    "cold_reentry_item_absent": true,
+    "older_test02_save_compatibility": false,
+    "native_binary_render_match": true,
+    "walkability_bitfields_match": true
+  },
+  "target_sha256": "486079780ead7f6134f9b59201c10a3e661b77eecf6dfc41f84515c3964a7e60",
+  "test_battery_sha256": "fbb7bee0a151fa3c64e9d79b95e6de53baccd526e5a93903fef87f23a1e2a58e"
+}

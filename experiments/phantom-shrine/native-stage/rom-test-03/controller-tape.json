@@ -1,0 +1,63 @@
+{
+  "core": "mGBA 0.10.5",
+  "rom": "Test_03.private.gba",
+  "fresh_route": [
+    {
+      "phase": "new game",
+      "seq": "600 900 1:START 100 1:START 90 12:START 120 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 30",
+      "expected": "4:1 at (6,4)"
+    },
+    {
+      "phase": "enter shrine",
+      "seq": "90:L 8 40:U 8 20:R 180 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 33:R 8 95:D 8 16:R 12 12:D 150",
+      "expected": "1:59 at (7,32), full light"
+    },
+    {
+      "phase": "main hall and blocked wall attempt",
+      "seq": "300:U 10",
+      "expected": "1:59 at (7,16)"
+    },
+    {
+      "phase": "east",
+      "seq": "8:D 20 240:R 12",
+      "expected": "1:59 at (20,17)"
+    },
+    {
+      "phase": "door",
+      "seq": "260:U 12",
+      "expected": "1:59 at (20,4)"
+    },
+    {
+      "phase": "item room",
+      "seq": "8:R 20 40:U 120",
+      "expected": "1:60 at (7,7)"
+    }
+  ],
+  "item_pickup": {
+    "seq": "40:U 20 40:R 20 8:R 20 8:A 90 8:A 50 8:A 90 8:A 40",
+    "expected": "Ataranine native pickup and ball disappears"
+  },
+  "bag_check": {
+    "seq": "8:START 40 8:A 90",
+    "expected": "Ataranine x1 and native evasion description"
+  },
+  "leave_reenter": {
+    "from": "after pickup before bag",
+    "seq": "56:L 20 90:D 120 40:U 120",
+    "expected": "return main and then item room, ball absent"
+  },
+  "save_branch": {
+    "seq": "40:U 20 40:R 20 8:START 40 8:R 12 8:R 12 8:A 90 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 500",
+    "expected": "128KiB native save"
+  },
+  "cold_continue_and_bag": {
+    "fresh_core_and_battery_import": true,
+    "seq": "1600 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:A 240 8:START 40 8:A 90",
+    "expected": "same item room and identical item bag frame x1"
+  },
+  "cold_reenter": {
+    "from": "cold continue before bag",
+    "seq": "24:L 18 8:L 20 90:D 120 40:U 120",
+    "expected": "item remains absent"
+  }
+}

@@ -14,7 +14,8 @@ This checkpoint is an independent **Japanese-ROM development experiment**. The p
 - [x] Inherited placeholder cave-darkness issue reproduced in Test 01 and fixed in Test 02.
 - [x] Official mGBA 0.10.5 fresh-game test: home entry, movement, both room transitions and return to Shirahana Town.
 - [x] Fresh native 128 KiB save and cold Continue at item room (9,4), identical rendered frame, return warp still working.
-- [ ] Verify and restore the original Team Cosmo guard roster and event IDs, Meadoa encounter data, and Ataranine pickup.
+- [x] Test 03: restore native Ataranine item ID 62; native pickup, bag quantity ×1, no respawn on room return and cold save/reload verified in mGBA.
+- [ ] Verify and stage Team Cosmo guard roster/event IDs and Meadoa encounter (original internal IDs and placeholder wild table now audited).
 - [ ] Reconcile further unknown geometry and integrate only after testing original progression; no unrecovered original ending claimed.
 
 ## Download and rebuild
@@ -30,3 +31,9 @@ This checkpoint is an independent **Japanese-ROM development experiment**. The p
 The 2019 official development footage confirmed the named Phantom Shrine hallway, Team Cosmo battle, wild male Lv34 Meadoa encounter, and Ataranine item room. The original 2019 map ROM is not recovered. The geometry is evidence-guided reconstruction, not original 2019 source data. The temporary door placement, walkability and reverse transitions are fan-made staging for testing, not verified historical logic. Unknown original parts and unrecovered event data must remain clearly marked.
 
 Next milestone: identify the native guard/item IDs and verify their event logic before adding them to the isolated test. Keep this checkpoint intact and do not modify the English campaign.
+
+## Current Test 03 checkpoint
+
+![Native Ataranine pickup and save verification](native-stage/rom-test-03/Phantom_Shrine_Test_03_Ataranine.png)
+
+[Test 03 package](native-stage/rom-test-03/Procyon_Phantom_Shrine_Test_03.zip) • [BPS](native-stage/rom-test-03/Procyon_Phantom_Shrine_Test_03.bps) • [Native event audit](native-stage/rom-test-03/NATIVE-EVENT-AUDIT.md). Japanese 2018-04-01 base only, target CRC32 `1C710CFD`. Start fresh: Test 02 item-room saves may retain old object templates. Original item record is unchanged, and the pickup flag is a provisional staging flag, not a recovered 2019 flag. The 2018 Shrine wild tables are all placeholder Bajiru; Meadoa was observed at level 34 in 2019. Exact trainer party is not present in the scanned older grunt records. No wild encounters or guard battle enabled yet.
