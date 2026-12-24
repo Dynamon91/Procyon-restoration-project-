@@ -1,0 +1,437 @@
+{
+  "source_size": 33554432,
+  "source_sha1": "9245bb00cdea9b963910a3e1d4b9ae1a98c53921",
+  "source_crc32": "5DF0FDD0",
+  "target_sha256": "1735b7671b18e91fb362ec5db225c1d4e532ef117fd6d0ce93c75b473e817781",
+  "target_crc32": "569A1C88",
+  "patch_sha256": "defa6669e83314fd52a5294c593be4530adb248d5ad6cad02e34312a4fcfc3e4",
+  "parent_test05_sha256": "bd392fd0089b1fb40718a86e269c4a1200ee925d8545b1074528e001e35da42d",
+  "symbols": {
+    "observed_left_guard_text": {
+      "offset": 15666164,
+      "length": 43
+    },
+    "reserved_text_space": {
+      "offset": 15666208,
+      "length": 52
+    },
+    "observed_defeated_guard_text": {
+      "offset": 15666260,
+      "length": 31
+    },
+    "observed_left_guard_script": {
+      "offset": 15666292,
+      "length": 9
+    },
+    "observed_right_guard_script": {
+      "offset": 15666304,
+      "length": 9
+    },
+    "observed_second_guard_no_dialogue": {
+      "offset": 15666316,
+      "length": 1
+    },
+    "staging_return_text": {
+      "offset": 15666320,
+      "length": 25
+    },
+    "staging_return_warp": {
+      "offset": 15666348,
+      "length": 11
+    },
+    "staging_return_script": {
+      "offset": 15666360,
+      "length": 23
+    },
+    "futaai_original_actors_and_two_observed_guards": {
+      "offset": 15666384,
+      "length": 288
+    },
+    "futaai_door_warps": {
+      "offset": 15666672,
+      "length": 72
+    },
+    "futaai_staged_event_header": {
+      "offset": 15666744,
+      "length": 20
+    },
+    "main_stage_guard_objects": {
+      "offset": 15666764,
+      "length": 72
+    },
+    "observed_right_guard_text": {
+      "offset": 15666836,
+      "length": 53
+    }
+  },
+  "changes": [
+    {
+      "offset": 62912,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 63036,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 68612,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 68704,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 69484,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 85824,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 151824,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 226780,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 227244,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 273748,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 274240,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 276080,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 521644,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 521892,
+      "length": 55,
+      "old_sha256": "16efc2b5ef687bc8471f43f72de3401b0c7a4350e40a63553f94f09c9975921f",
+      "new_sha256": "35622238b8b88fd7c8379a73b6fc388234b9fe94ab9bd1cb77b8b025cc172698"
+    },
+    {
+      "offset": 819440,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 860242,
+      "length": 88,
+      "old_sha256": "314efce173f56e0176bee3025b40180eda62826b6c1f8691eeb4fa9e4b70a554",
+      "new_sha256": "db0b71a2cf4aa4597fb9d589d43292dde9c8fe70f3595556a13dd85ee3fb90d7"
+    },
+    {
+      "offset": 889000,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 889228,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 1131316,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 1137928,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 1230900,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 2048760,
+      "length": 2,
+      "old_sha256": "97c1ac79e206db39219e9ea3d92c53a04f121b8e2dcd7bd6be2f1c340a757653",
+      "new_sha256": "7705908f04c25d6b805c2ae2c3510571fb1ca50509429756526d89d3f58d6aee"
+    },
+    {
+      "offset": 2051360,
+      "length": 3,
+      "old_sha256": "b7869dccd2846780bc7cd6addc4a7de07a98ca79ff107afbedcaa08e030b418b",
+      "new_sha256": "c2541171f9e911101ec8723f389b39d37119292330ed64e841bdf105b208ff96"
+    },
+    {
+      "offset": 2060160,
+      "length": 3,
+      "old_sha256": "26cb2ca31848c515a27ab43f805163d346f064de820a9df4e919cdd226113214",
+      "new_sha256": "b29ae32ce2f0e514aa34bcba0450c40211286f98c8222f9bcf61952e28641e75"
+    },
+    {
+      "offset": 2063680,
+      "length": 3,
+      "old_sha256": "83220f4c6f75bc9fd165ee38ef6b8a5bcf11fa178f64cadb70e5a5e405c4b9dd",
+      "new_sha256": "b29ae32ce2f0e514aa34bcba0450c40211286f98c8222f9bcf61952e28641e75"
+    },
+    {
+      "offset": 2123440,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 3223156,
+      "length": 8,
+      "old_sha256": "d792cb205e043636f64510e358ba7eb19fc2e24e0506fc7492f264eb4873a34c",
+      "new_sha256": "40b3b0f4d86536bcd5bcd148ebbf9f963a8ccd3c526ae9b77f24c16f5dfd062a"
+    },
+    {
+      "offset": 3225912,
+      "length": 50,
+      "old_sha256": "a44febd1f0be6ba482d239cc46be2ede2318b1621c89d4267d55f6ca466fe7f4",
+      "new_sha256": "1606ebe7403fb738a2b5b89f63d6e836a45e4aac6af1eb79c49bd01452542b35"
+    },
+    {
+      "offset": 3229780,
+      "length": 3,
+      "old_sha256": "644365cc93d09995c45610c5d7c981c2fbe9e557429af34f996061d2d077e077",
+      "new_sha256": "dc5252365a2c3fecb42ccf52e8e483b27baefd89ae6b43c4d7cf2ed02bca85d0"
+    },
+    {
+      "offset": 3237993,
+      "length": 2,
+      "old_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7",
+      "new_sha256": "52b0030b43d9ad34047ec088ff5bd317a4376ce62b82d516816657e658873946"
+    },
+    {
+      "offset": 3738744,
+      "length": 3,
+      "old_sha256": "0cd035a5afd5943aa8fafb597956e91e508bd818d83de5ee2a0d99791bfa4729",
+      "new_sha256": "d6f629e69af7bd38a9adf8c135ad9672d00c6bb453a307ae34d1584c60134b0f"
+    },
+    {
+      "offset": 10236676,
+      "length": 24108,
+      "old_sha256": "76ab366cb0d2a043074035db093e2c25e0de5ce66756c0df0555c4f2e1256f25",
+      "new_sha256": "0f1ccead7db1f72b5e648bc79215a9b664b4c16ebc22bbce90878f3a2e9d86d3"
+    },
+    {
+      "offset": 12323004,
+      "length": 2352,
+      "old_sha256": "e30dbc447e85397bba885a6fa851d6e4ad805c09c6c4425c755d5763dd68925d",
+      "new_sha256": "577958823540c936acd45fc9b2d317adad2daf3fab28e84a7d005807dd3b6d4c"
+    },
+    {
+      "offset": 14876116,
+      "length": 3,
+      "old_sha256": "76a706a91f296f87a24c3e667115f8b82848b0e8bb7d583d0d22de6fa96f0534",
+      "new_sha256": "5d907e0fde2626779e20b489099e276dce6c3f0de43fe04424d5253ad7acfa3a"
+    },
+    {
+      "offset": 15666164,
+      "length": 724,
+      "old_sha256": "1978f22701cb32e57270624123325aaee6d2338b0a5c97306d56ed7076cb0003",
+      "new_sha256": "b94470822fe8618682c6756187281b00832b8b0b4823685cd8efe5bcb68fa765"
+    },
+    {
+      "offset": 20609724,
+      "length": 7740,
+      "old_sha256": "d71b8aac0ff3abad8aa6c899ae6ca2cdad711e28c034698ea59b271dbca98b84",
+      "new_sha256": "60d9a869258d31e36810a2bfefb184f0189eb09b581f9c9d2c5b90cc6ef354e7"
+    },
+    {
+      "offset": 23724032,
+      "length": 59432,
+      "old_sha256": "de7d929e494f75b7dfeedcc12b88716f08ffaf4d983757a35dfb02183788fce3",
+      "new_sha256": "e7234b65859a90a22f29f7f53f679ef90d2b0ba869e94841c2a98c676c92d22c"
+    }
+  ],
+  "staging_bank": [
+    15666164,
+    15666889,
+    15674356
+  ],
+  "native_exterior": {
+    "map": "3:14",
+    "header": 3229776,
+    "original_layout": true,
+    "original_graphics": true,
+    "door_cells": [
+      [
+        10,
+        6
+      ],
+      [
+        11,
+        6
+      ]
+    ],
+    "new_warp_slots": [
+      4,
+      5
+    ],
+    "temporary_spawn": [
+      11,
+      9
+    ],
+    "temporary_helper": [
+      12,
+      18
+    ],
+    "connection": {
+      "direction": "east",
+      "group": 3,
+      "map": 31,
+      "name": "612ばんどうろ",
+      "offset": 6,
+      "reciprocal_direction": "west",
+      "reciprocal_offset": -6,
+      "original_bytes_preserved": true,
+      "further_east": {
+        "group": 3,
+        "map": 8,
+        "name": "リョクオウシティ"
+      }
+    }
+  },
+  "guards": {
+    "exterior_left": [
+      9,
+      7
+    ],
+    "exterior_right": [
+      14,
+      8
+    ],
+    "first_interior": [
+      8,
+      23
+    ],
+    "second_interior": [
+      24,
+      5
+    ],
+    "second_script": "idle; unobserved original dialogue and roster",
+    "second_facing": "left; four-direction native sprite visual comparison"
+  },
+  "verification": {
+    "core": "mGBA 0.10.5",
+    "native_futaai_original_map_layout": true,
+    "original_futaai_map_scripts_and_other_door_routes_preserved": true,
+    "source_video_registration_frames": 11,
+    "source_registration_offsets": {
+      "0": [
+        64,
+        56
+      ],
+      "0.5": [
+        64,
+        56
+      ],
+      "1": [
+        64,
+        56
+      ],
+      "2": [
+        64,
+        40
+      ],
+      "3": [
+        48,
+        40
+      ],
+      "4": [
+        48,
+        40
+      ],
+      "5": [
+        112,
+        40
+      ],
+      "6": [
+        112,
+        40
+      ],
+      "7": [
+        112,
+        40
+      ],
+      "8": [
+        112,
+        40
+      ],
+      "9": [
+        64,
+        24
+      ]
+    },
+    "native_futaai_door_cells_both_passed": true,
+    "shrine_exit_to_original_futaai": true,
+    "empty_party_blocked": true,
+    "temporary_return_helper_yes_works": true,
+    "native_starter": true,
+    "first_guard_video_aligned": true,
+    "exterior_left_dialogue": true,
+    "exterior_right_dialogue": true,
+    "exterior_right_proofread_extra_te": true,
+    "second_guard_video_aligned": true,
+    "second_guard_facing_visual_comparison": true,
+    "second_guard_no_unobserved_battle": true,
+    "meadoa_native_escape": true,
+    "normal_item_pickup": true,
+    "normal_battery_bytes": 131072,
+    "normal_cold_bag_identical": true,
+    "item_no_respawn": true,
+    "qa_guard_reward": 1480,
+    "qa_guard_victory": true,
+    "qa_fixture": "private controlled Lv100 Bajiru; no enhanced statistics in final ROM",
+    "qa_guard_original_postbattle_dialogue": true,
+    "qa_guard_reentry_no_rematch": true,
+    "qa_guard_cold_dialogue": true,
+    "route612_east_entry": true,
+    "route612_west_return": true,
+    "final_revision_text_only_after_full_route_tests": true
+  }
+}
