@@ -1,0 +1,71 @@
+{
+  "route612": [
+    {
+      "xy": [
+        15,
+        9
+      ],
+      "variable": "0x4071",
+      "value": 10,
+      "script": "0x37c268"
+    },
+    {
+      "xy": [
+        15,
+        10
+      ],
+      "variable": "0x4071",
+      "value": 10,
+      "script": "0x37c2b9"
+    }
+  ],
+  "ryokuou": [
+    {
+      "xy": [
+        1,
+        25
+      ],
+      "variable": "0x4071",
+      "value": 9,
+      "script": "0x37bc34"
+    },
+    {
+      "xy": [
+        1,
+        26
+      ],
+      "variable": "0x4071",
+      "value": 9,
+      "script": "0x37bc8b"
+    },
+    {
+      "xy": [
+        1,
+        27
+      ],
+      "variable": "0x4071",
+      "value": 9,
+      "script": "0x37bca7"
+    },
+    {
+      "xy": [
+        1,
+        28
+      ],
+      "variable": "0x4071",
+      "value": 9,
+      "script": "0x37bcc3"
+    }
+  ],
+  "route_trainers": [
+    44,
+    258,
+    223
+  ],
+  "native_end": {
+    "flag_set": "0x1177",
+    "var": "0x4071",
+    "value": 11
+  },
+  "original_shrine_door": "unconditional blockers; no confirmed original unlock"
+}
