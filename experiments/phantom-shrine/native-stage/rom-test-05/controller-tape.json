@@ -1,0 +1,43 @@
+{
+  "version": "Test05 final",
+  "core": "mGBA 0.10.5",
+  "fresh_route": [
+    {
+      "name": "fresh boot and shrine",
+      "seq": "600 900 1:START 100 1:START 90 12:START 120 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 30 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 8:A 45 30 90:L 8 40:U 8 20:R 180 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 40 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 33:R 8 95:D 8 16:R 12 12:D 150"
+    },
+    {
+      "name": "no party access denial then town",
+      "seq": "120:U 120 8:A 180 8:B 40 8:D 180"
+    },
+    {
+      "name": "native starter",
+      "seq": "160:L 12 160:U 12 24:D 12 50:L 12 100:U 12 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 50 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:A 70 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 80:R 20 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:D 20 60:R 20 16:D 12 16:R 12 8:U 20 8:A 100 8:A 100 8:A 100 8:A 100 8:A 100 8:A 100 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180 8:B 180"
+    },
+    {
+      "name": "verify party and native return to Shrine",
+      "seq": "8:START 40 8:R 12 8:A 90 8:B 40 8:B 40 40:L 20 180:D 180 8:B 80 40:L 20 180:D 180 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 8:A 75 90:D 180 64:D 12 112:R 12 80:D 12 48:R 12 40:U 120 40:D 150 8:A 90 64:U 20"
+    }
+  ],
+  "guard_branch_from_before_guard": "32:U 120 8:A 90 8:A 120 8:A 180 8:A 150 8:A 150 8:A 150 8:A 150 100",
+  "wild_branch_from_before_guard": "24:L 12 145:U 20 12:R 16 60:U 16 200:R 20 240",
+  "escape_and_item_room": "8:A 150 8:A 150 8:R 12 8:D 12 8:A 100 8:A 120 160:R 20 260:U 12 8:R 20 40:U 120 8:A 150 8:A 150 8:R 12 8:D 12 8:A 100 8:A 250 20:R 20 260:U 12 8:R 20 40:U 120",
+  "pickup": "40:U 20 40:R 20 8:R 20 8:A 90 8:A 50 8:A 90 8:A 40",
+  "save": "8:START 40 8:R 12 8:A 90 8:A 60 8:A 60 8:A 60 8:A 60 8:A 60 500",
+  "cold_continue": "1600 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:START 60 8:A 240",
+  "cold_bag": "8:START 40 8:R 12 8:R 12 8:A 90",
+  "cold_reentry": "56:L 20 90:D 120 40:U 120",
+  "note": "Wild RNG or dialogue timing may differ; inspect screen and adjust harmless inputs rather than assuming success.",
+  "normal_logo_branch": "32:U 120 8:A 90 8:A 120 8:A 40 then sample every 8 frames, stable frame index 4",
+  "private_qa_fixture": "Only controlled validation: before guard set party at 0x02024238 level100, HP999 and five stats900. Not part of final ROM. Enhanced party never distributed.",
+  "native_qa_victory_tape": [
+    "32:U 120 8:A 90 8:A 120 8:A 40 then 80 frames and 350; 8:A 150 repeated 4 times; 100",
+    "8:A 500 then 8:A 120 repeated 5 times",
+    "8:A 500 then 8:A 120 repeated 5 times",
+    "400 8:A 100 8:A 100 8:A 100 90 8:A 150 8:A 150",
+    "8:A 150 8:A 90 8:A 90 8:B 40 112:D 180",
+    "20:U 120 40:D 150 96:U 100; interact with guard",
+    "native save and cold boot; face right and A to verify no rematch"
+  ],
+  "negative_control": "At native intro private fixture opponent 224 and map type4 (RAM only). Test04 and Test05 native original Pokeball 10 frames matched."
+}
