@@ -1,0 +1,88 @@
+{
+  "rom_sha256": "9687404fd21d231132505052f77801b04c1c694c1590da9846e566e01d1f6cda",
+  "rom_unchanged": true,
+  "baseline_battery_sha256": "bbd378416aaafe1d2d57e8117f3fd4307f76fb0667753a7f04442f3c3caf2114",
+  "battery_sha256": "31fd60db1985dbaf417073b457562d4fb2190ee953d64c81729addc37587c2cd",
+  "battery_size": 131072,
+  "checkpoint": {
+    "group": 7,
+    "map": 3,
+    "x": 11,
+    "y": 13,
+    "story_stage": 5
+  },
+  "training": {
+    "native_wild_victories": [
+      "Kapiba",
+      "Melan",
+      "Setoshiva",
+      "Chitchi"
+    ],
+    "xp_before": 1105,
+    "xp_after": 1360,
+    "level_before": 10,
+    "level_after": 11,
+    "kapiba_hp": [
+      35,
+      35
+    ],
+    "moves": [
+      33,
+      45,
+      189,
+      352
+    ],
+    "pp": [
+      35,
+      40,
+      10,
+      20
+    ],
+    "bulldoze_learned": false,
+    "poplar_defeated": false,
+    "mizar_badge": false,
+    "rigel_badge": true,
+    "all_three_hisoku_trainers_previously_defeated": true,
+    "cold_continue_verified": true,
+    "native_inputs_only": true,
+    "ram_writes": 0
+  },
+  "party": [
+    {
+      "species": 10,
+      "level": 11,
+      "xp": 1360,
+      "hp": [
+        35,
+        35
+      ]
+    },
+    {
+      "species": 14,
+      "level": 5,
+      "xp": 208,
+      "hp": [
+        21,
+        21
+      ]
+    },
+    {
+      "species": 32,
+      "level": 8,
+      "xp": 314,
+      "hp": [
+        28,
+        28
+      ]
+    },
+    {
+      "species": 2,
+      "level": 18,
+      "xp": 3975,
+      "hp": [
+        53,
+        53
+      ]
+    }
+  ]
+}
