@@ -1,0 +1,53 @@
+{
+  "rom_sha256": "9687404fd21d231132505052f77801b04c1c694c1590da9846e566e01d1f6cda",
+  "previous_battery_sha256": "f9ebd51ca3f25980fe7b7c8f21e919db902ed9d35f4c60713b68a27624970e17",
+  "new_battery_sha256": "ade7addc8977374008b4814f3de576da21f2fc76bc057bda8cbb770c3a1b9cf9",
+  "new_battery_bytes": 131072,
+  "cold_continue": {
+    "map_group": 34,
+    "map_number": 1,
+    "xy": [
+      11,
+      13
+    ],
+    "story_variable_4071": 3,
+    "bajiru": {
+      "level": 8,
+      "hp": 27,
+      "max_hp": 27
+    },
+    "chitchi": {
+      "level": 3,
+      "hp": 16,
+      "max_hp": 16
+    },
+    "potion": 7,
+    "poke_ball": 10,
+    "money": 56,
+    "late_gate_flags_1176_1177": false
+  },
+  "verified": [
+    "Route 602 crossed; trainer Kaede defeated (Chitchi Lv5 and Setoshiva Lv4)",
+    "Taisha Pokemon Center healed the party and gentleman encountered",
+    "Native north-road request started",
+    "Gate to Tsuyukusa Forest entered",
+    "Native Bug Catcher Mushio defeated; Bajiru reached Lv8",
+    "Forest exited, stock purchased normally using game money, both party members healed",
+    "Cold Continue from 128 KiB battery on exact Test08"
+  ],
+  "not_verified": [
+    "Forest rival victory",
+    "First Gym badge",
+    "Full natural run to Phantom Shrine"
+  ],
+  "input_method": "only native joypad input and read-only state inspection; no QA memory changes; no new ROM patch",
+  "source_guide": "https://w.atwiki.jp/altair1/pages/672.html",
+  "screenshots": {
+    "12-taisha.png": "23e986c01c6c29e95eeab6a25b39bcac270698edd7269935d204b39216ecaf10",
+    "12-request.png": "a5367807de16717964e31ddbaf578d23ac4ad4124d7a3fd0d1a6e21adff87995",
+    "12-forest.png": "edae89d47bc1313c56f6a3e0a138f6d82e29ce7c77674c7053ce487b7b3b6a8a",
+    "12-hit2.png": "a968713e010cf6b097ed84b2341c913c11c1a6ec9ec08fb197e6d59460d51a11",
+    "12-buy-potions.png": "dc75177f44221c45605176605393c1af9bb1da4c426fc774dd5f3682d5edcbb7",
+    "12-cold.png": "bb0ae6215701362c5fed4600854430b19422b6f4a41829605ad129f379854bd0"
+  }
+}
