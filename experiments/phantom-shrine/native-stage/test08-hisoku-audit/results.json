@@ -1,0 +1,97 @@
+{
+  "rom_sha256": "9687404fd21d231132505052f77801b04c1c694c1590da9846e566e01d1f6cda",
+  "previous_battery_sha256": "5d063b3059d823148f5b622476be9fb6eb754502d538b63c3fb77ce4edbfc816",
+  "new_battery_sha256": "bbd378416aaafe1d2d57e8117f3fd4307f76fb0667753a7f04442f3c3caf2114",
+  "new_battery_bytes": 131072,
+  "cold_continue": {
+    "map_group": 7,
+    "map_number": 3,
+    "xy": [
+      11,
+      13
+    ],
+    "story_variable_4071": 5,
+    "party": [
+      {
+        "species_id": 2,
+        "name": "Bajirus",
+        "level": 18,
+        "hp": 53,
+        "experience": 3975,
+        "moves": [
+          148,
+          72,
+          437,
+          320
+        ]
+      },
+      {
+        "species_id": 14,
+        "name": "Chitchi",
+        "level": 5,
+        "hp": 21,
+        "experience": 208,
+        "moves": [
+          33,
+          28,
+          98,
+          0
+        ]
+      },
+      {
+        "species_id": 32,
+        "name": "Melan",
+        "level": 8,
+        "hp": 28,
+        "experience": 314,
+        "moves": [
+          1,
+          204,
+          52,
+          241
+        ]
+      },
+      {
+        "species_id": 10,
+        "name": "Kapiba",
+        "level": 10,
+        "hp": 33,
+        "experience": 1105,
+        "moves": [
+          33,
+          45,
+          189,
+          352
+        ]
+      }
+    ],
+    "flags": {
+      "0x820": true,
+      "0x821": false,
+      "0x565": true,
+      "0x508": true,
+      "0x566": true,
+      "0x1176": false,
+      "0x1177": false
+    }
+  },
+  "checks": {
+    "route603_traversal": true,
+    "native_melan_capture": true,
+    "native_kapiba_capture": true,
+    "tm42_pickup_native": true,
+    "tm03_water_pulse_learned": true,
+    "tm42_pikkari_learned": true,
+    "native_gym_trainers_defeated": [
+      101,
+      8,
+      102
+    ],
+    "native_leader_room_access": true,
+    "poplar_defeated": false,
+    "cold_battery_continue": true,
+    "rom_edits": false,
+    "ram_writes_or_cheats": false
+  },
+  "next": "Train Kapiba for Bulldoze at Lv12 and Melan for varied support; defeat Poplar and verify Mizar Badge/TM44."
+}
