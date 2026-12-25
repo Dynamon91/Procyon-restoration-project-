@@ -1,0 +1,61 @@
+{
+  "source_rom_sha256": "f7165eb62287e21ec8b7fd3bc54dedb6cdff7c08782567b0ff5597ac63de7ef1",
+  "community_json_sha256": "734a22451e10bbef34cefc196407a7fc7a36da10bb9dbdfe74a0e1ec8fbe9e39",
+  "data_source": "https://github.com/pit-true/gyakubikiPD/blob/main/all_pokemon_data.json",
+  "native_species_ids_checked": 411,
+  "defined_stat_records": 313,
+  "zero_or_incomplete_stat_records": 98,
+  "exact_unique_community_stat_matches": 313,
+  "exact_native_name_matches": 313,
+  "valid_lz_front_back_palette_records": 311,
+  "matches_question_placeholder_front": 0,
+  "matches_question_placeholder_back": 0,
+  "controls": [
+    {
+      "id": 164,
+      "name": "Shunpu",
+      "zero_stats": true,
+      "front_back_question_placeholder": true
+    },
+    {
+      "id": 210,
+      "name": "Meadoa",
+      "zero_stats": true,
+      "front_back_question_placeholder": true
+    }
+  ],
+  "community_moves_not_yet_compared": true,
+  "shown_ids": [
+    22,
+    23,
+    70,
+    116,
+    153,
+    158,
+    159,
+    160,
+    218,
+    222,
+    310,
+    311,
+    347,
+    356,
+    360,
+    394,
+    164,
+    210
+  ],
+  "standard_sprite_exceptions": [
+    {
+      "name": "リーテイル",
+      "internal_species_id": 154,
+      "standard_sprite_check_exception": "('0x7032de', 4, 3, 2048)"
+    },
+    {
+      "name": "テルテン",
+      "internal_species_id": 385,
+      "standard_sprite_check_exception": "('0x706ad8', 8192, 2048)"
+    }
+  ],
+  "published_source_classification": "community patch/data secondary; original ROM native bytes independently verified"
+}
