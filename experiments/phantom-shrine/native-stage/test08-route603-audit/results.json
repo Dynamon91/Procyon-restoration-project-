@@ -1,0 +1,68 @@
+{
+  "rom_sha256": "9687404fd21d231132505052f77801b04c1c694c1590da9846e566e01d1f6cda",
+  "previous_battery_sha256": "afab47f485e4a31151ce64b8c196dcef166aa46ab7029b2b351e54fc691ee528",
+  "new_battery_sha256": "5d063b3059d823148f5b622476be9fb6eb754502d538b63c3fb77ce4edbfc816",
+  "new_battery_bytes": 131072,
+  "cold_continue": {
+    "map_group": 3,
+    "map_number": 37,
+    "xy": [
+      13,
+      58
+    ],
+    "story_variable_4071": 5,
+    "starter": {
+      "species_id": 2,
+      "native_name": "バジルス",
+      "level": 16,
+      "hp": 48,
+      "max_hp": 48,
+      "experience": 2819,
+      "moves": [
+        148,
+        72,
+        75,
+        320
+      ]
+    },
+    "chitchi": {
+      "species_id": 14,
+      "level": 5,
+      "hp": 21,
+      "max_hp": 21,
+      "experience": 208
+    },
+    "key_items": {
+      "town_map": 361,
+      "tm_case": 364,
+      "voucher": 352,
+      "important_letter": 274
+    },
+    "hm05": 343,
+    "tm03": 291,
+    "flags": {
+      "0x820": true,
+      "0x1111": true,
+      "0x1112": true,
+      "0x1113": true,
+      "0x1116": true,
+      "0x1176": false,
+      "0x1177": false,
+      "0x1182": true
+    }
+  },
+  "checks": {
+    "flash_learned_native": true,
+    "darkness_cleared_native": true,
+    "shamine_three_encounters": true,
+    "amulet_received_and_exchanged": true,
+    "voucher_received": true,
+    "route603_entered": true,
+    "important_letter_and_poketab_received": true,
+    "native_evolution": true,
+    "cold_battery_continue": true,
+    "rom_edits": false,
+    "ram_writes_or_cheats": false
+  },
+  "next": "Traverse Route 603 to Hisoku City and challenge Poplar for the second badge."
+}
