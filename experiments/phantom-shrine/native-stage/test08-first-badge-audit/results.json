@@ -1,0 +1,85 @@
+{
+  "rom_sha256": "9687404fd21d231132505052f77801b04c1c694c1590da9846e566e01d1f6cda",
+  "previous_battery_sha256": "ade7addc8977374008b4814f3de576da21f2fc76bc057bda8cbb770c3a1b9cf9",
+  "new_battery_sha256": "afab47f485e4a31151ce64b8c196dcef166aa46ab7029b2b351e54fc691ee528",
+  "new_battery_bytes": 131072,
+  "cold_continue": {
+    "map_group": 6,
+    "map_number": 5,
+    "xy": [
+      11,
+      13
+    ],
+    "story_variable_4071": 3,
+    "bajiru": {
+      "level": 14,
+      "hp": 40,
+      "max_hp": 40,
+      "experience": 1982,
+      "moves": [
+        78,
+        72,
+        75,
+        320
+      ]
+    },
+    "chitchi": {
+      "level": 5,
+      "hp": 21,
+      "max_hp": 21,
+      "experience": 208,
+      "moves": [
+        33,
+        28,
+        98,
+        0
+      ]
+    },
+    "potion": 1,
+    "poke_ball": 10,
+    "tm03": {
+      "item_id": 291,
+      "quantity": 1
+    },
+    "hm05": {
+      "item_id": 343,
+      "quantity": 1
+    },
+    "flags": {
+      "0x820": true,
+      "0x1116": true,
+      "0x1182": true,
+      "0x1176": false,
+      "0x1177": false
+    }
+  },
+  "verified": [
+    "Bajiru trained naturally to Lv11, learned Mega Drain by replacing Growl",
+    "Forest Bug Catcher Mushito defeated; Chitchi gained levels through native battles",
+    "Forest rival Lv7 Chitchi and Lv9 Steak (Suteki) defeated; Chitchi finished with Quick Attack after Bajiru fainted",
+    "Taisha Cosmo grunt Lv9 Parakka and Lv9 Ekans defeated; Bajiru reached Lv12",
+    "Native Taisha Gym entry, trainer ID5 defeated, Igusa defeated all three native opponents",
+    "Rigel Badge (flag 0x820), TM03 (item 291) and HM05 (item 343) obtained",
+    "Independent cold Continue from 128 KiB battery: badge, TM, HM, stats, party healed verified"
+  ],
+  "not_verified": [
+    "Actual Flash activation in deeper forest",
+    "Shamine amulet and Route 603 unlock",
+    "Full natural run to Phantom Shrine"
+  ],
+  "input_method": "only native joypad input and read-only state inspection; no QA memory changes; no new ROM patch",
+  "source_guide": [
+    "https://w.atwiki.jp/altair1/pages/672.html",
+    "https://w.atwiki.jp/altair1/pages/673.html"
+  ],
+  "screenshots": {
+    "13-nextwild8.png": "476ea649ae49715e92706a2fcfbc91d1fc939afcabc6931258210c4eeb96a8df",
+    "13-chitchirival2.png": "ebc76d53dbe74becfb44eb22c546ef9b94cc1cca0d16259c7e4936746b0f930f",
+    "13-ekans3.png": "5dedf3e5f6394c6b3b99574b1c46cfb775999e943f5609cebea755208ce2c752",
+    "13-gym-enter.png": "6da32947c8d0a4154e305cbe4a247d750455b642c0ce37ec32924a1fa81fad42",
+    "13-badge.png": "f97cfe6bec80504a5aaa94082b49b94ea72c18cdda0cdf3d10b5ff598f1e6426",
+    "13-hm05.png": "6dbc88cdb02459c4a5bd39284c1c2b5992d1621d8499446704815c1dac3767c8",
+    "13-firstbadge-cold.png": "6f4e26dd374376c02290791102f0d7440794d6b95b2af5cea3e8a31621d87d55",
+    "13-rock2.png": "2e3d91a49e2448c4c0e0baf502f8a0a6a22bf306b91568f33a9e28b0fc3d42e5"
+  }
+}

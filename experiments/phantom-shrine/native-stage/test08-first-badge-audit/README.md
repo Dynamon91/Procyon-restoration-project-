@@ -1,0 +1,7 @@
+# Test 08 — first badge and HM05 (clean campaign, 2026-12-25)
+
+Continues the genuine early-game checkpoint in [Route 602 audit](../test08-clean-route-audit/README.md), **not** the controlled late Gym fixture. Exact Test 08 ROM unchanged. Bajiru trained to Lv11 and learned Mega Drain; Chitchi finished the forest rival with native Quick Attack after Bajiru fainted. The Taisha Team Cosmo grunt, native Gym trainer and Igusa were defeated via native inputs. Igusa's three opponents were Amekuji Lv10, Pureshion Lv11 and Relicanth Lv12. Rigel Badge (flag 0x820), TM03 (item 291) and HM05 (item 343) were earned through original dialogue. Both party members were healed before saving at Taisha's Pokémon Center.
+
+Independent mGBA 0.10.5 cold Continue from the 128 KiB battery verifies the badge, both items, levels/HP and original progression; no QA RAM writes, cheats, fabricated rewards or prior late-game save. Story variable remains 3 at the verified checkpoint; the later Shrine gate flags remain unset. Next: teach Flash and verify the forest's second visit, Shamine amulet and Route 603 unlock naturally. The original 2018 [route guide](https://w.atwiki.jp/altair1/pages/672.html) and [Taisha Gym guide](https://w.atwiki.jp/altair1/pages/673.html) informed navigation and preparation. No original ROM, reference footage, historical creator patches or private saves are included.
+
+The montage contains real emulator frames, scaled 2× using nearest-neighbor. See results.json for exact checks and limits.
