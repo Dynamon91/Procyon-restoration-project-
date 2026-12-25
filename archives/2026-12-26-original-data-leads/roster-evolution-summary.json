@@ -1,0 +1,662 @@
+{
+  "trainer_records_checked": 743,
+  "evolution_record_base": "0x21615c",
+  "evolutions": {
+    "22": [
+      [
+        4,
+        35,
+        23,
+        0
+      ]
+    ],
+    "23": [],
+    "70": [],
+    "116": [],
+    "153": [
+      [
+        4,
+        34,
+        154,
+        0
+      ]
+    ],
+    "158": [
+      [
+        4,
+        14,
+        159,
+        0
+      ]
+    ],
+    "159": [
+      [
+        4,
+        36,
+        160,
+        0
+      ]
+    ],
+    "160": [],
+    "164": [],
+    "210": [],
+    "218": [],
+    "222": [],
+    "310": [],
+    "311": [],
+    "347": [],
+    "356": [],
+    "360": [],
+    "394": [
+      [
+        4,
+        34,
+        311,
+        0
+      ]
+    ]
+  },
+  "roster_matches": [
+    {
+      "trainer": 81,
+      "trainer_name": "ダミー",
+      "level": 61,
+      "species": 153,
+      "party_format": 1,
+      "slot": 2
+    },
+    {
+      "trainer": 222,
+      "trainer_name": "ヒサノ",
+      "level": 32,
+      "species": 70,
+      "party_format": 0,
+      "slot": 2
+    },
+    {
+      "trainer": 303,
+      "trainer_name": "ダミー",
+      "level": 27,
+      "species": 22,
+      "party_format": 0,
+      "slot": 0
+    },
+    {
+      "trainer": 347,
+      "trainer_name": "ダミー",
+      "level": 26,
+      "species": 22,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 367,
+      "trainer_name": "ダミー",
+      "level": 45,
+      "species": 116,
+      "party_format": 0,
+      "slot": 0
+    },
+    {
+      "trainer": 374,
+      "trainer_name": "ダミー",
+      "level": 63,
+      "species": 23,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 385,
+      "trainer_name": "ダミー",
+      "level": 64,
+      "species": 70,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 393,
+      "trainer_name": "ダミー",
+      "level": 65,
+      "species": 23,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 396,
+      "trainer_name": "ダミー",
+      "level": 63,
+      "species": 159,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 417,
+      "trainer_name": "ヒトツバ",
+      "level": 27,
+      "species": 116,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 421,
+      "trainer_name": "ダミー",
+      "level": 33,
+      "species": 22,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 423,
+      "trainer_name": "ダミー",
+      "level": 40,
+      "species": 70,
+      "party_format": 2,
+      "slot": 1
+    },
+    {
+      "trainer": 427,
+      "trainer_name": "ダミー",
+      "level": 66,
+      "species": 311,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 437,
+      "trainer_name": "ダミー",
+      "level": 64,
+      "species": 116,
+      "party_format": 0,
+      "slot": 2
+    },
+    {
+      "trainer": 437,
+      "trainer_name": "ダミー",
+      "level": 63,
+      "species": 164,
+      "party_format": 0,
+      "slot": 3
+    },
+    {
+      "trainer": 442,
+      "trainer_name": "ダミー",
+      "level": 39,
+      "species": 116,
+      "party_format": 0,
+      "slot": 0
+    },
+    {
+      "trainer": 450,
+      "trainer_name": "ダミー",
+      "level": 65,
+      "species": 160,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 468,
+      "trainer_name": "ダミー",
+      "level": 33,
+      "species": 116,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 492,
+      "trainer_name": "ダミー",
+      "level": 66,
+      "species": 311,
+      "party_format": 1,
+      "slot": 1
+    },
+    {
+      "trainer": 504,
+      "trainer_name": "ダミー",
+      "level": 66,
+      "species": 70,
+      "party_format": 2,
+      "slot": 0
+    },
+    {
+      "trainer": 507,
+      "trainer_name": "ダミー",
+      "level": 36,
+      "species": 22,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 514,
+      "trainer_name": "ダミー",
+      "level": 68,
+      "species": 160,
+      "party_format": 0,
+      "slot": 1
+    },
+    {
+      "trainer": 529,
+      "trainer_name": "ダミー",
+      "level": 69,
+      "species": 70,
+      "party_format": 1,
+      "slot": 0
+    },
+    {
+      "trainer": 533,
+      "trainer_name": "ダミー",
+      "level": 37,
+      "species": 22,
+      "party_format": 0,
+      "slot": 0
+    },
+    {
+      "trainer": 551,
+      "trainer_name": "ダミー",
+      "level": 84,
+      "species": 311,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 554,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 310,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 561,
+      "trainer_name": "ミラージュ",
+      "level": 100,
+      "species": 23,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 569,
+      "trainer_name": "ミラージュ",
+      "level": 100,
+      "species": 222,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 591,
+      "trainer_name": "ミラージュ",
+      "level": 100,
+      "species": 70,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 592,
+      "trainer_name": "ミラージュ",
+      "level": 100,
+      "species": 360,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 610,
+      "trainer_name": "ミラージュ",
+      "level": 100,
+      "species": 360,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 612,
+      "trainer_name": "ミラージュ",
+      "level": 100,
+      "species": 356,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 619,
+      "trainer_name": "キリ",
+      "level": 100,
+      "species": 311,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 630,
+      "trainer_name": "スレナ",
+      "level": 100,
+      "species": 218,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 631,
+      "trainer_name": "タケシ",
+      "level": 100,
+      "species": 310,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 632,
+      "trainer_name": "マリー",
+      "level": 100,
+      "species": 70,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 634,
+      "trainer_name": "レイカ",
+      "level": 100,
+      "species": 356,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 634,
+      "trainer_name": "レイカ",
+      "level": 100,
+      "species": 23,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 649,
+      "trainer_name": "ミヤマ",
+      "level": 100,
+      "species": 310,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 658,
+      "trainer_name": "アマナ",
+      "level": 100,
+      "species": 222,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 658,
+      "trainer_name": "アマナ",
+      "level": 100,
+      "species": 160,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 664,
+      "trainer_name": "コナギ",
+      "level": 100,
+      "species": 347,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 665,
+      "trainer_name": "スレナ",
+      "level": 100,
+      "species": 70,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 675,
+      "trainer_name": "ダミー",
+      "level": 80,
+      "species": 310,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 678,
+      "trainer_name": "ダミー",
+      "level": 82,
+      "species": 70,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 681,
+      "trainer_name": "ダミー",
+      "level": 80,
+      "species": 222,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 682,
+      "trainer_name": "ダミー",
+      "level": 80,
+      "species": 310,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 694,
+      "trainer_name": "みてい",
+      "level": 100,
+      "species": 360,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 705,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 311,
+      "party_format": 3,
+      "slot": 3
+    },
+    {
+      "trainer": 706,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 356,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 708,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 360,
+      "party_format": 3,
+      "slot": 3
+    },
+    {
+      "trainer": 709,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 70,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 709,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 218,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 709,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 222,
+      "party_format": 3,
+      "slot": 3
+    },
+    {
+      "trainer": 713,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 218,
+      "party_format": 3,
+      "slot": 4
+    },
+    {
+      "trainer": 714,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 356,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 715,
+      "trainer_name": "ダミー",
+      "level": 100,
+      "species": 356,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 716,
+      "trainer_name": "グリーン",
+      "level": 100,
+      "species": 160,
+      "party_format": 3,
+      "slot": 2
+    },
+    {
+      "trainer": 717,
+      "trainer_name": "ダミー",
+      "level": 53,
+      "species": 23,
+      "party_format": 1,
+      "slot": 0
+    },
+    {
+      "trainer": 718,
+      "trainer_name": "ゴールド",
+      "level": 100,
+      "species": 310,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 721,
+      "trainer_name": "ヒカリ",
+      "level": 100,
+      "species": 23,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 723,
+      "trainer_name": "トウコ",
+      "level": 100,
+      "species": 356,
+      "party_format": 3,
+      "slot": 0
+    },
+    {
+      "trainer": 735,
+      "trainer_name": "ホオノキ",
+      "level": 100,
+      "species": 222,
+      "party_format": 3,
+      "slot": 3
+    },
+    {
+      "trainer": 738,
+      "trainer_name": "カンゾウ",
+      "level": 100,
+      "species": 347,
+      "party_format": 3,
+      "slot": 1
+    },
+    {
+      "trainer": 739,
+      "trainer_name": "ギンノ",
+      "level": 100,
+      "species": 218,
+      "party_format": 3,
+      "slot": 3
+    },
+    {
+      "trainer": 740,
+      "trainer_name": "デリック",
+      "level": 100,
+      "species": 347,
+      "party_format": 3,
+      "slot": 0
+    }
+  ],
+  "direct_trainerbattle_map_object_matches": [
+    {
+      "trainer": 610,
+      "map": [
+        1,
+        121
+      ],
+      "map_label": "しるしのはやし",
+      "coordinate": [
+        10,
+        5
+      ],
+      "script_offset": "0x16db50",
+      "trainerbattle_type": 0
+    },
+    {
+      "trainer": 612,
+      "map": [
+        1,
+        121
+      ],
+      "map_label": "しるしのはやし",
+      "coordinate": [
+        12,
+        13
+      ],
+      "script_offset": "0x16db7e",
+      "trainerbattle_type": 0
+    },
+    {
+      "trainer": 619,
+      "map": [
+        1,
+        121
+      ],
+      "map_label": "しるしのはやし",
+      "coordinate": [
+        19,
+        24
+      ],
+      "script_offset": "0x16dc1f",
+      "trainerbattle_type": 0
+    },
+    {
+      "trainer": 222,
+      "map": [
+        3,
+        31
+      ],
+      "map_label": "612ばんどうろ",
+      "coordinate": [
+        21,
+        5
+      ],
+      "script_offset": "0x9c1f00",
+      "trainerbattle_type": 0
+    },
+    {
+      "trainer": 450,
+      "map": [
+        3,
+        55
+      ],
+      "map_label": "25ばん　どうろ",
+      "coordinate": [
+        47,
+        8
+      ],
+      "script_offset": "0x7f69a0",
+      "trainerbattle_type": 0
+    }
+  ],
+  "limitations": "Direct trainerbattle-map-object match only, no claim of later trainer reachability. Dummy trainer parties are not proof of intended use. No ROM/save changes."
+}
