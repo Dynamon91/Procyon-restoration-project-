@@ -1,0 +1,136 @@
+{
+  "rom_sha256": "9687404fd21d231132505052f77801b04c1c694c1590da9846e566e01d1f6cda",
+  "previous_battery_sha256": "bcb8d7b805ade74b9be5ed53ef7cd67314ea0c072b03e141b992f7b419c9621a",
+  "battery_sha256": "b6fdbe2ab2482882f800d40b5cde4d49b9e7820c20c2e3bac0e3d0abb922caee",
+  "battery_size": 131072,
+  "cold_continue_verified": true,
+  "emulator": "mGBA 0.10.5",
+  "checkpoint": {
+    "group": 7,
+    "map": 3,
+    "x": 11,
+    "y": 13,
+    "story_stage": 5
+  },
+  "party": [
+    {
+      "species": 32,
+      "level": 16,
+      "xp": 2536,
+      "moves": [
+        2,
+        204,
+        52,
+        527
+      ],
+      "pp": [
+        25,
+        20,
+        25,
+        20
+      ],
+      "hp": [
+        46,
+        46
+      ]
+    },
+    {
+      "species": 10,
+      "level": 16,
+      "xp": 4536,
+      "moves": [
+        33,
+        495,
+        189,
+        352
+      ],
+      "pp": [
+        35,
+        20,
+        10,
+        20
+      ],
+      "hp": [
+        47,
+        47
+      ]
+    },
+    {
+      "species": 14,
+      "level": 5,
+      "xp": 208,
+      "moves": [
+        33,
+        28,
+        98,
+        0
+      ],
+      "pp": [
+        35,
+        15,
+        30,
+        0
+      ],
+      "hp": [
+        21,
+        21
+      ]
+    },
+    {
+      "species": 2,
+      "level": 18,
+      "xp": 3975,
+      "moves": [
+        148,
+        72,
+        437,
+        320
+      ],
+      "pp": [
+        20,
+        15,
+        30,
+        15
+      ],
+      "hp": [
+        53,
+        53
+      ]
+    }
+  ],
+  "flags": {
+    "0x820": true,
+    "0x821": false,
+    "0x565": true,
+    "0x508": true,
+    "0x566": true,
+    "0x54c": true,
+    "0x562": true,
+    "0x564": true,
+    "0x1176": false,
+    "0x1177": false
+  },
+  "native_wild_victories": 23,
+  "native_trainers_defeated": [
+    76,
+    98,
+    100
+  ],
+  "native_double_battle": true,
+  "items": {
+    "98": 1,
+    "15": 6,
+    "13": 6
+  },
+  "native_inputs_only": true,
+  "ram_writes": 0,
+  "poplar_defeated": false,
+  "native_boss_entry_verified": true,
+  "kalaran_defeated_in_unsaved_native_battle_test": true,
+  "kalaran_attack_stage_final": 0,
+  "melize_engaged": true,
+  "melize_defeated": false,
+  "koshan_reached": false,
+  "observed": "Charm three times lowered Kalaran Attack by six stages, enabling Bulldoze victory. Replayed from native prebattle checkpoint, fully healed Melan survived Thunder Punch at 6 HP and Charm reduced Melize Attack, but Swords Dance restored it. Cleared no gym badge; latest safe native checkpoint before attempts kept. No boss or story edits.",
+  "next": "Train Melan to natural Lv20 evolution to Melize; use bulk/Charm strategy, consider Lv22 Kapiland and strengthen the party as required for actual Mizar badge."
+}
