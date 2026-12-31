@@ -1,0 +1,67 @@
+[
+  {
+    "room": 75,
+    "name": "Herb shrine",
+    "dimensions": [
+      13,
+      13
+    ],
+    "map_grid_sha256": "737597d8629519033f42e489c0cdac2d796ee779d788d16ef993704b37e47da8",
+    "attribute_sha256": "462075568206b52c9f80a6f4a390e15bd9b2269546131efd94490069f5400253",
+    "new_8px_tiles": 97,
+    "old_layout": 3027872,
+    "new_layout": 28275948
+  },
+  {
+    "room": 76,
+    "name": "Poison laboratory",
+    "dimensions": [
+      13,
+      13
+    ],
+    "map_grid_sha256": "57078455bd13f346724d36d1795d0bd605a9d468ade7059dfdfdc940f1fe25d8",
+    "attribute_sha256": "462075568206b52c9f80a6f4a390e15bd9b2269546131efd94490069f5400253",
+    "new_8px_tiles": 98,
+    "old_layout": 3028248,
+    "new_layout": 28335616
+  },
+  {
+    "room": 77,
+    "name": "Steel foundry",
+    "dimensions": [
+      13,
+      13
+    ],
+    "map_grid_sha256": "893f0b875dec54705677c668e07a7384d1f1d6f476ac02e723d251d9a1564559",
+    "attribute_sha256": "462075568206b52c9f80a6f4a390e15bd9b2269546131efd94490069f5400253",
+    "new_8px_tiles": 100,
+    "old_layout": 3027496,
+    "new_layout": 29543336
+  },
+  {
+    "room": 78,
+    "name": "Ember citadel",
+    "dimensions": [
+      28,
+      24
+    ],
+    "map_grid_sha256": "c9712339c039e633248ef887081435ca9d0a31aba00dc0b3a91f69ee4eac4feb",
+    "attribute_sha256": "462075568206b52c9f80a6f4a390e15bd9b2269546131efd94490069f5400253",
+    "new_8px_tiles": 100,
+    "old_layout": 3029628,
+    "new_layout": 12344184
+  },
+  {
+    "room": 79,
+    "name": "Champion marble",
+    "dimensions": [
+      13,
+      20
+    ],
+    "map_grid_sha256": "750cf669dde310b2989d3f26f368e0b3df6134b12cd22bc594f906eed3988156",
+    "attribute_sha256": "462075568206b52c9f80a6f4a390e15bd9b2269546131efd94490069f5400253",
+    "new_8px_tiles": 20,
+    "old_layout": 3030184,
+    "new_layout": 28480072
+  }
+]

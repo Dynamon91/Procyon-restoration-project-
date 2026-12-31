@@ -1,0 +1,11 @@
+# Procyon Test18 — art reconstruction C: five unique League chambers
+A cumulative private patch based on exact Japanese April 2018 ROM and Test17. Native map tile grids, sizes, borders, collisions/elevation, metatile behaviour attributes, NPC placements, warps, events, scripts, trainer records and species/moves/stats/held items remain identical to Test17. Exactly five map layout pointers and their five indexed-layout pointers are redirected to private copies; the sole changed layout member is the secondary tileset pointer. The original shared tileset and all unrelated maps, Kamukamu, Higan and Hall of Fame are unchanged. Art is a new interpretation of the supplied Gemini concepts, not recovered official graphics. No new story or difficulty changes.
+- 1:75 shrine: moss stone flooring, wooden wall and ceremonial cord, planted bonsai in prior pillar footprint, leaf mosaic.
+- 1:76 laboratory: dark panels, pipes, individual luminous purple vats, poison droplet mosaic.
+- 1:77 foundry: riveted metal floor/walls, gears on the original pillar spaces, industrial mosaic.
+- 1:78 ember citadel: red basalt brick, flame sconces and braziers, fire mosaic; entire native two-part 28x24 structure and statues retained.
+- 1:79 champion: ivory/gold architecture, blue geometric floor, blue/gold entry runner, original octagonal geometry and central seal retained.
+All art is native 4bpp tile graphics with private 16-color palettes.
+## Engine verification
+Actual Test18 mGBA 0.10.5 entry into 1:75 and first trainer battle initialized exact 5 Pokémon/20 approved slots. Existing real 128 KiB save cold-loaded at Biwaku PC, six party members unchanged, 19 existing progression flags true, all five League battle flags false. Separate isolated Test17-derived QA fixture verifies graphics and native traversal 1:75→76→77→78→79→80; all five full native-resolution screens are provided as evidence. Fixture flags are not earned battle wins; no fixture ROM or save shipped. Actual campaign and full move/held-item effects QA outstanding; English main remains unchanged.
+Apply cumulative BPS to pristine Japanese 2018-04-01 source, never stack patches. Original ROM and saves not overwritten. Use a copy of the real Test17 checkpoint named to match the new ROM. No ROM or QA fixture distributed.
