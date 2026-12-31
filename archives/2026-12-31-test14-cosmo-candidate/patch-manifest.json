@@ -493,8 +493,8 @@
     "native_eight_badge_access": "PASS",
     "native_Aran_battle": "PASS begins with native roster; all three species observed",
     "native_league_guard_before_Aran": "PASS",
-    "cold_continue": "PASS Futaai Town (15,17), eight badges + Shine + Higan",
-    "battle_victory": "PENDING; no engine crash, party not strong enough against Tentacruel",
+    "cold_continue": "PASS: Futaai Town (15,17), eight badges, Shine/Higan/Aran flags, full healed party, 128 KiB",
+    "battle_victory": "PASS: all three defeated by native controls; flag 0x7fd true, no rematch, altar correct, cold Continue twice; final healed battery e77af40aedbf1129d591eeb8095f05391adcc4f646f62869219ef8574d53d12c",
     "legendary_identity": "UNRESOLVED; no species invented",
     "league_entry": "PROTECTED; lobby repair pending"
   }
