@@ -1,0 +1,56 @@
+[
+  {
+    "map": "1:75",
+    "dimensions": [
+      13,
+      13
+    ],
+    "layout_sha256": "737597d8629519033f42e489c0cdac2d796ee779d788d16ef993704b37e47da8",
+    "warp_sha256": "6303b2e566e770be1772eab75564f10b71cfd28231462c9112a998c5671a5d2b"
+  },
+  {
+    "map": "1:76",
+    "dimensions": [
+      13,
+      13
+    ],
+    "layout_sha256": "57078455bd13f346724d36d1795d0bd605a9d468ade7059dfdfdc940f1fe25d8",
+    "warp_sha256": "b382ab60810ebe35d8bd300fc3f5cbce517e95d648b631ec850233ab8e80fe0f"
+  },
+  {
+    "map": "1:77",
+    "dimensions": [
+      13,
+      13
+    ],
+    "layout_sha256": "893f0b875dec54705677c668e07a7384d1f1d6f476ac02e723d251d9a1564559",
+    "warp_sha256": "4dea13e68eb79074853e380ae22e2de312e6398a6bfb2eade7a331c094c2c8e2"
+  },
+  {
+    "map": "1:78",
+    "dimensions": [
+      28,
+      24
+    ],
+    "layout_sha256": "c9712339c039e633248ef887081435ca9d0a31aba00dc0b3a91f69ee4eac4feb",
+    "warp_sha256": "889804ef0e837c3c82eab7357040f5ce8b37e4000f0419fbde03ba5b82ffb270"
+  },
+  {
+    "map": "1:79",
+    "dimensions": [
+      13,
+      20
+    ],
+    "layout_sha256": "750cf669dde310b2989d3f26f368e0b3df6134b12cd22bc594f906eed3988156",
+    "warp_sha256": "75b89df219937425f04e7cf607823cc8f0fe0713870c89c0b7ab28eeee7bc656"
+  },
+  {
+    "map": "1:80",
+    "dimensions": [
+      11,
+      13
+    ],
+    "layout_sha256": "8924f980b762c90615fd8b9eefc4c2e3b8550402da0f9a6e2b63696f85e07e7a",
+    "warp_sha256": "3027195222424c9f8fee380679f4f812b4febd24c47b6885e87abbf22752961e"
+  }
+]
