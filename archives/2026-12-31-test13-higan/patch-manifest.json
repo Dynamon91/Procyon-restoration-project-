@@ -1,0 +1,1056 @@
+{
+  "source_size": 33554432,
+  "source_sha1": "9245bb00cdea9b963910a3e1d4b9ae1a98c53921",
+  "source_crc32": "5DF0FDD0",
+  "target_sha256": "7be594a92db6a47c39c6e788794f134ef9087a3a126d4dfd154c52eaea690bee",
+  "target_crc32": "8B6A816F",
+  "patch_sha256": "feee77bfff7c5db6448568749cc2632d0e57296af7fd326a9ef931495a0ca15e",
+  "parent_test12_sha256": "4b93f606410e86c4fedcefe265d1e631afd064db9d5b17a2c2e3140e61bf5961",
+  "symbols": {
+    "higan_battle": {
+      "offset": 28396992,
+      "length": 2308
+    },
+    "higan_battle_palette": {
+      "offset": 28399300,
+      "length": 40
+    },
+    "higan_ow_0": {
+      "offset": 28399340,
+      "length": 256
+    },
+    "higan_ow_1": {
+      "offset": 28399596,
+      "length": 256
+    },
+    "higan_ow_2": {
+      "offset": 28399852,
+      "length": 256
+    },
+    "higan_ow_3": {
+      "offset": 28400108,
+      "length": 256
+    },
+    "higan_ow_4": {
+      "offset": 28400364,
+      "length": 256
+    },
+    "higan_ow_5": {
+      "offset": 28400620,
+      "length": 256
+    },
+    "higan_ow_6": {
+      "offset": 28400876,
+      "length": 256
+    },
+    "higan_ow_7": {
+      "offset": 28401132,
+      "length": 256
+    },
+    "higan_ow_8": {
+      "offset": 28401388,
+      "length": 256
+    },
+    "higan_ow_9": {
+      "offset": 28401644,
+      "length": 256
+    },
+    "higan_frames": {
+      "offset": 28401900,
+      "length": 80
+    },
+    "higan_info": {
+      "offset": 28401980,
+      "length": 36
+    },
+    "kihada_tiles": {
+      "offset": 28402016,
+      "length": 3840
+    },
+    "kihada_layout": {
+      "offset": 28405856,
+      "length": 28
+    },
+    "pc_guest_text": {
+      "offset": 28405884,
+      "length": 18
+    },
+    "pc_guest": {
+      "offset": 28405904,
+      "length": 10
+    },
+    "kihada_pc_objects": {
+      "offset": 28405916,
+      "length": 48
+    },
+    "kihada_pc_warps": {
+      "offset": 28405964,
+      "length": 8
+    },
+    "kihada_pc_events": {
+      "offset": 28405972,
+      "length": 20
+    },
+    "kihada_pc_empty_map_script": {
+      "offset": 28405992,
+      "length": 1
+    },
+    "kihada_pc_header": {
+      "offset": 28405996,
+      "length": 28
+    },
+    "kihada_mart_objects": {
+      "offset": 28406024,
+      "length": 24
+    },
+    "kihada_mart_warps": {
+      "offset": 28406048,
+      "length": 24
+    },
+    "kihada_mart_events": {
+      "offset": 28406072,
+      "length": 20
+    },
+    "kihada_mart_empty_map_script": {
+      "offset": 28406092,
+      "length": 1
+    },
+    "kihada_mart_header": {
+      "offset": 28406096,
+      "length": 28
+    },
+    "higan_arena_tilebytes": {
+      "offset": 28406124,
+      "length": 20480
+    },
+    "higan_arena_palettes": {
+      "offset": 28426604,
+      "length": 416
+    },
+    "higan_arena_metatiles": {
+      "offset": 28427020,
+      "length": 10240
+    },
+    "higan_arena_attributes": {
+      "offset": 28437260,
+      "length": 2560
+    },
+    "higan_arena_tileset_primary": {
+      "offset": 28439820,
+      "length": 24
+    },
+    "arena_secondary_blank": {
+      "offset": 28439844,
+      "length": 12288
+    },
+    "arena_secondary_metatiles": {
+      "offset": 28452132,
+      "length": 6144
+    },
+    "arena_secondary_attributes": {
+      "offset": 28458276,
+      "length": 1536
+    },
+    "higan_arena_tileset_secondary": {
+      "offset": 28459812,
+      "length": 24
+    },
+    "arena_border": {
+      "offset": 28459836,
+      "length": 8
+    },
+    "arena_map": {
+      "offset": 25989132,
+      "length": 1792
+    },
+    "arena_layout": {
+      "offset": 25990924,
+      "length": 28
+    },
+    "trainer_760_party": {
+      "offset": 25990952,
+      "length": 32
+    },
+    "trainer_761_party": {
+      "offset": 25990984,
+      "length": 32
+    },
+    "trainer_762_party": {
+      "offset": 25991016,
+      "length": 32
+    },
+    "trainer_763_party": {
+      "offset": 25991048,
+      "length": 32
+    },
+    "trainer_764_party": {
+      "offset": 25991080,
+      "length": 80
+    },
+    "trainer_table13": {
+      "offset": 25991160,
+      "length": 24480
+    },
+    "higan_done_text": {
+      "offset": 26015640,
+      "length": 30
+    },
+    "higan_done": {
+      "offset": 26015672,
+      "length": 10
+    },
+    "need_seven_text": {
+      "offset": 26015684,
+      "length": 17
+    },
+    "need_seven": {
+      "offset": 26015704,
+      "length": 10
+    },
+    "need_lamps_text": {
+      "offset": 26015716,
+      "length": 27
+    },
+    "need_lamps": {
+      "offset": 26015744,
+      "length": 10
+    },
+    "lamp_already_text": {
+      "offset": 26015756,
+      "length": 13
+    },
+    "lamp_already": {
+      "offset": 26015772,
+      "length": 10
+    },
+    "lamp_0_text": {
+      "offset": 26015784,
+      "length": 17
+    },
+    "lamp_0": {
+      "offset": 26015804,
+      "length": 23
+    },
+    "lamp_1_text": {
+      "offset": 26015828,
+      "length": 17
+    },
+    "lamp_1": {
+      "offset": 26015848,
+      "length": 23
+    },
+    "lamp_2_text": {
+      "offset": 26015872,
+      "length": 17
+    },
+    "lamp_2": {
+      "offset": 26015892,
+      "length": 23
+    },
+    "lamp_3_text": {
+      "offset": 26015916,
+      "length": 17
+    },
+    "lamp_3": {
+      "offset": 26015936,
+      "length": 23
+    },
+    "gymtrainer0_intro": {
+      "offset": 26015960,
+      "length": 15
+    },
+    "gymtrainer0_loss": {
+      "offset": 26015976,
+      "length": 6
+    },
+    "gymtrainer0_post": {
+      "offset": 26015984,
+      "length": 12
+    },
+    "gymtrainer0": {
+      "offset": 26015996,
+      "length": 23
+    },
+    "gymtrainer1_intro": {
+      "offset": 26016020,
+      "length": 15
+    },
+    "gymtrainer1_loss": {
+      "offset": 26016036,
+      "length": 6
+    },
+    "gymtrainer1_post": {
+      "offset": 26016044,
+      "length": 12
+    },
+    "gymtrainer1": {
+      "offset": 26016056,
+      "length": 23
+    },
+    "gymtrainer2_intro": {
+      "offset": 26016080,
+      "length": 15
+    },
+    "gymtrainer2_loss": {
+      "offset": 26016096,
+      "length": 6
+    },
+    "gymtrainer2_post": {
+      "offset": 26016104,
+      "length": 12
+    },
+    "gymtrainer2": {
+      "offset": 26016116,
+      "length": 23
+    },
+    "gymtrainer3_intro": {
+      "offset": 26016140,
+      "length": 15
+    },
+    "gymtrainer3_loss": {
+      "offset": 26016156,
+      "length": 6
+    },
+    "gymtrainer3_post": {
+      "offset": 26016164,
+      "length": 12
+    },
+    "gymtrainer3": {
+      "offset": 26016176,
+      "length": 23
+    },
+    "higan_intro": {
+      "offset": 26016200,
+      "length": 43
+    },
+    "higan_loss": {
+      "offset": 26016244,
+      "length": 16
+    },
+    "higan_award_text": {
+      "offset": 26016260,
+      "length": 18
+    },
+    "higan_award": {
+      "offset": 26016280,
+      "length": 13
+    },
+    "higan_script": {
+      "offset": 26016296,
+      "length": 174
+    },
+    "gymguide_text": {
+      "offset": 26016472,
+      "length": 35
+    },
+    "gymguide": {
+      "offset": 26016508,
+      "length": 10
+    },
+    "higan_gym_objects": {
+      "offset": 26016520,
+      "length": 144
+    },
+    "higan_gym_warps": {
+      "offset": 26016664,
+      "length": 16
+    },
+    "higan_gym_bg": {
+      "offset": 26016680,
+      "length": 48
+    },
+    "higan_gym_events": {
+      "offset": 26016728,
+      "length": 20
+    },
+    "higan_gym_empty_map_script": {
+      "offset": 26016748,
+      "length": 1
+    },
+    "higan_gym_header": {
+      "offset": 26016752,
+      "length": 28
+    },
+    "house0_text": {
+      "offset": 26016780,
+      "length": 27
+    },
+    "house0": {
+      "offset": 26016808,
+      "length": 10
+    },
+    "kihada_house0_objects": {
+      "offset": 26016820,
+      "length": 24
+    },
+    "kihada_house0_warps": {
+      "offset": 26016844,
+      "length": 24
+    },
+    "kihada_house0_events": {
+      "offset": 26016868,
+      "length": 20
+    },
+    "kihada_house0_empty_map_script": {
+      "offset": 26016888,
+      "length": 1
+    },
+    "kihada_house0_header": {
+      "offset": 26016892,
+      "length": 28
+    },
+    "house1_text": {
+      "offset": 26016920,
+      "length": 27
+    },
+    "house1": {
+      "offset": 26016948,
+      "length": 10
+    },
+    "kihada_house1_objects": {
+      "offset": 26016960,
+      "length": 24
+    },
+    "kihada_house1_warps": {
+      "offset": 26016984,
+      "length": 24
+    },
+    "kihada_house1_events": {
+      "offset": 26017008,
+      "length": 20
+    },
+    "kihada_house1_empty_map_script": {
+      "offset": 26017028,
+      "length": 1
+    },
+    "kihada_house1_header": {
+      "offset": 26017032,
+      "length": 28
+    },
+    "house2_text": {
+      "offset": 26017060,
+      "length": 27
+    },
+    "house2": {
+      "offset": 26017088,
+      "length": 10
+    },
+    "kihada_house2_objects": {
+      "offset": 26017100,
+      "length": 24
+    },
+    "kihada_house2_warps": {
+      "offset": 26017124,
+      "length": 24
+    },
+    "kihada_house2_events": {
+      "offset": 26017148,
+      "length": 20
+    },
+    "kihada_house2_empty_map_script": {
+      "offset": 26017168,
+      "length": 1
+    },
+    "kihada_house2_header": {
+      "offset": 26017172,
+      "length": 28
+    },
+    "group34_extended": {
+      "offset": 26017200,
+      "length": 56
+    },
+    "city_resident1_text": {
+      "offset": 26017256,
+      "length": 33
+    },
+    "city_resident1": {
+      "offset": 26017292,
+      "length": 10
+    },
+    "city_resident2_text": {
+      "offset": 26017304,
+      "length": 18
+    },
+    "city_resident2": {
+      "offset": 26017324,
+      "length": 10
+    },
+    "city_resident3_text": {
+      "offset": 26017336,
+      "length": 24
+    },
+    "city_resident3": {
+      "offset": 26017360,
+      "length": 10
+    },
+    "city_resident4_text": {
+      "offset": 26017372,
+      "length": 18
+    },
+    "city_resident4": {
+      "offset": 26017392,
+      "length": 10
+    },
+    "city_resident5_text": {
+      "offset": 26017404,
+      "length": 19
+    },
+    "city_resident5": {
+      "offset": 26017424,
+      "length": 10
+    },
+    "city_sign_text": {
+      "offset": 26017436,
+      "length": 19
+    },
+    "city_sign": {
+      "offset": 26017456,
+      "length": 10
+    },
+    "kihada_city_objects": {
+      "offset": 26017468,
+      "length": 120
+    },
+    "kihada_city_warps": {
+      "offset": 26017588,
+      "length": 48
+    },
+    "kihada_city_bg": {
+      "offset": 26017636,
+      "length": 12
+    },
+    "kihada_city_events": {
+      "offset": 26017648,
+      "length": 20
+    },
+    "league_pending_text": {
+      "offset": 26017668,
+      "length": 33
+    },
+    "league_pending": {
+      "offset": 26017704,
+      "length": 10
+    },
+    "rokusho_guard_objects": {
+      "offset": 26017716,
+      "length": 96
+    },
+    "rokusho_guard_events": {
+      "offset": 26017812,
+      "length": 20
+    }
+  },
+  "changes": [
+    {
+      "offset": 62912,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 63036,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 68612,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 68704,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 69484,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 85824,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 151824,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 226780,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 227244,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 273748,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 274240,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 276080,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 521644,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 521892,
+      "length": 56,
+      "old_sha256": "e939fef7be7c756e8a9df0dcdf82373f49bb7c640469dd8f96abbc53fa488fa3",
+      "new_sha256": "388f2ce0416ddc41b8dcc516e335f56ca2e96eeca7fb174dcd5ce54fd4c33ec5"
+    },
+    {
+      "offset": 819440,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 860242,
+      "length": 88,
+      "old_sha256": "314efce173f56e0176bee3025b40180eda62826b6c1f8691eeb4fa9e4b70a554",
+      "new_sha256": "db0b71a2cf4aa4597fb9d589d43292dde9c8fe70f3595556a13dd85ee3fb90d7"
+    },
+    {
+      "offset": 889000,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 889228,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 1131316,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 1137928,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 1230900,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 2048760,
+      "length": 2,
+      "old_sha256": "97c1ac79e206db39219e9ea3d92c53a04f121b8e2dcd7bd6be2f1c340a757653",
+      "new_sha256": "7705908f04c25d6b805c2ae2c3510571fb1ca50509429756526d89d3f58d6aee"
+    },
+    {
+      "offset": 2051360,
+      "length": 3,
+      "old_sha256": "b7869dccd2846780bc7cd6addc4a7de07a98ca79ff107afbedcaa08e030b418b",
+      "new_sha256": "c2541171f9e911101ec8723f389b39d37119292330ed64e841bdf105b208ff96"
+    },
+    {
+      "offset": 2060160,
+      "length": 3,
+      "old_sha256": "26cb2ca31848c515a27ab43f805163d346f064de820a9df4e919cdd226113214",
+      "new_sha256": "b29ae32ce2f0e514aa34bcba0450c40211286f98c8222f9bcf61952e28641e75"
+    },
+    {
+      "offset": 2063680,
+      "length": 3,
+      "old_sha256": "83220f4c6f75bc9fd165ee38ef6b8a5bcf11fa178f64cadb70e5a5e405c4b9dd",
+      "new_sha256": "b29ae32ce2f0e514aa34bcba0450c40211286f98c8222f9bcf61952e28641e75"
+    },
+    {
+      "offset": 2068040,
+      "length": 4,
+      "old_sha256": "bdff0d1085c1e72cf8db5e9c12a8705b5c318d01d1a795af5b3b3cef156658cc",
+      "new_sha256": "0a7dac9e520f442d22073f1aa2d79a0dc53e8236a715018936fa2d1031693e83"
+    },
+    {
+      "offset": 2068160,
+      "length": 4,
+      "old_sha256": "5f278737d1c8bdc04bd29b1f2bf701d684c1c501cad9f04eedd005337e52ae5d",
+      "new_sha256": "08e241f5007998b4d2ad6bd0453d9d5935d9d056f46bfa19bf526d9cfbde892a"
+    },
+    {
+      "offset": 2069224,
+      "length": 4,
+      "old_sha256": "12de90fa310817dbfa37b9288ed1856ea66345a9c343915cc7cb9dcbe2a93b7d",
+      "new_sha256": "bd954e632d4d5e51e201c85de0c6ce2120915dc05c5c9635df36b5e022b942d0"
+    },
+    {
+      "offset": 2069344,
+      "length": 4,
+      "old_sha256": "569a095932fa4e693ac7df2bda43938453fa63fb5974f038d9ee1af915efc1fe",
+      "new_sha256": "11f4a0593f0c9f01270653ff7d33577e8622973c5d1c6e2fdea5d959a665c9c4"
+    },
+    {
+      "offset": 2123440,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 3222664,
+      "length": 4,
+      "old_sha256": "81c2f701d2bf9632e883bd82895d6f9f5ec682aec66ca9e051c8aa3920b487b5",
+      "new_sha256": "3f5041a585740c08318ae152a5f10bf471b2e8845f2b6613ed73fafba809381a"
+    },
+    {
+      "offset": 3223156,
+      "length": 12,
+      "old_sha256": "e675aafd96534d81d91a41bde7e5a2570efe6d19fc742a8d2a8fb24a88eacfbe",
+      "new_sha256": "9b869a0136ee55140f45b158d20d7ee3f9a7913159976768996b4a9669d5dc51"
+    },
+    {
+      "offset": 3223516,
+      "length": 4,
+      "old_sha256": "79435c52164ad598fd45358f4f288389bf6c1c0eb7b5662035db138ead038642",
+      "new_sha256": "c9ad3685466f3c575253d7da4683552a02313e3ca7562a382335510cad539f81"
+    },
+    {
+      "offset": 3224048,
+      "length": 4,
+      "old_sha256": "8e3d5a9711f13e5ba9de79e197ca5968549379294f1ca0236a5c599fcb7aaeac",
+      "new_sha256": "29306ea9c90fb9fb79aa65989f96945197b64c07ef7baf406f6b73bd63c5a712"
+    },
+    {
+      "offset": 3225912,
+      "length": 78,
+      "old_sha256": "05aecf0578150b2c564290faf525f9d9a85bbe91b9951b604d48cda4d6ea8475",
+      "new_sha256": "59cd370ff4f1757216b989fd316433c17e2755928109e57e2b94e455a642b8b4"
+    },
+    {
+      "offset": 3229556,
+      "length": 4,
+      "old_sha256": "09c9084248fcd298baa3b067ca714738a2ad6f0319220f961f7571c24004ee80",
+      "new_sha256": "f4098d827a6ddc7dc7005cf31eb607e3e5d42f5f237248431ccfa75fdf110806"
+    },
+    {
+      "offset": 3229640,
+      "length": 4,
+      "old_sha256": "6d596753833083283b4e9a4ff05050d66b58d3c5b3a12f31f7eb543388eeed29",
+      "new_sha256": "83c2c4c344e529b480ab3336a81deb904551a99fed0d631a7f17875237097173"
+    },
+    {
+      "offset": 3229780,
+      "length": 32,
+      "old_sha256": "e5c1dede4ef3cf60b38b8a2a9d858e969b1d28d0bbac91ff8e6b84afc9d45c45",
+      "new_sha256": "11889ef9b0b6eb9853c6bea226aaa544342cfd837c2ddcf070bb778c04cd43b8"
+    },
+    {
+      "offset": 3233052,
+      "length": 35,
+      "old_sha256": "f6f431f61a14684deca72df66f2e4022caac1484341df63ef6b2e2991dcff794",
+      "new_sha256": "b643679f9ff151e0e53727f859ab7718c75b57e75dad6f2a8ffea9afc0d81b9d"
+    },
+    {
+      "offset": 3237856,
+      "length": 4,
+      "old_sha256": "245dd7e8e5566a03666da63ad64d461b058940fce44816c7cc6d055e0b44320a",
+      "new_sha256": "1a93ca3cd0eabbcb871199db52e75b10f1e7293d6fe61195aef2c66f4fea21cf"
+    },
+    {
+      "offset": 3738744,
+      "length": 3,
+      "old_sha256": "0cd035a5afd5943aa8fafb597956e91e508bd818d83de5ee2a0d99791bfa4729",
+      "new_sha256": "d6f629e69af7bd38a9adf8c135ad9672d00c6bb453a307ae34d1584c60134b0f"
+    },
+    {
+      "offset": 5177632,
+      "length": 8,
+      "old_sha256": "9f89836fdc9a3afa8fb4c64877a290719d9d4143bdea8eda0566252fbe19b423",
+      "new_sha256": "36eedec04b6f54e8761fcd1e8aaad05ad843c48d1d5f1b436ae98558868c6ca6"
+    },
+    {
+      "offset": 10236676,
+      "length": 24108,
+      "old_sha256": "76ab366cb0d2a043074035db093e2c25e0de5ce66756c0df0555c4f2e1256f25",
+      "new_sha256": "0f1ccead7db1f72b5e648bc79215a9b664b4c16ebc22bbce90878f3a2e9d86d3"
+    },
+    {
+      "offset": 12323004,
+      "length": 2352,
+      "old_sha256": "e30dbc447e85397bba885a6fa851d6e4ad805c09c6c4425c755d5763dd68925d",
+      "new_sha256": "577958823540c936acd45fc9b2d317adad2daf3fab28e84a7d005807dd3b6d4c"
+    },
+    {
+      "offset": 14876116,
+      "length": 4,
+      "old_sha256": "0fd8f2fa1b02d759cab9b7ff8e52ce3d5f4159bb4f985b71d02bbb0a904a5351",
+      "new_sha256": "546b80b9cfa357d3e8787ca671c2715df0b05c0f0036ccf7b8db65e6ed48ca48"
+    },
+    {
+      "offset": 15666164,
+      "length": 1576,
+      "old_sha256": "f5f7315c7f053832c3496dfa74fb951e8780b2ebead8343ea2a59392889fa9eb",
+      "new_sha256": "e7359794824674b997f9cf92168f19fe4c758ad74ecf269855c487c9d306215e"
+    },
+    {
+      "offset": 17498184,
+      "length": 443,
+      "old_sha256": "01962fa0dfd142cada554f6fbf23f972d53b5e21ab8b6ab991255786fc762b97",
+      "new_sha256": "f3158396bbdfa6431e67c4c8f7debc9092b724823d32d34429384481ecceeb28"
+    },
+    {
+      "offset": 20609724,
+      "length": 7740,
+      "old_sha256": "d71b8aac0ff3abad8aa6c899ae6ca2cdad711e28c034698ea59b271dbca98b84",
+      "new_sha256": "60d9a869258d31e36810a2bfefb184f0189eb09b581f9c9d2c5b90cc6ef354e7"
+    },
+    {
+      "offset": 22938976,
+      "length": 25548,
+      "old_sha256": "1bd73baf0dc71bd2a1bf935223c5347b2e0de257d63356ad4911f214b04fa6b9",
+      "new_sha256": "1750b31e461ab9a9744655cc218d79617b63ad754f3c254d4b0e9ed0d0042265"
+    },
+    {
+      "offset": 23724032,
+      "length": 59432,
+      "old_sha256": "de7d929e494f75b7dfeedcc12b88716f08ffaf4d983757a35dfb02183788fce3",
+      "new_sha256": "e7234b65859a90a22f29f7f53f679ef90d2b0ba869e94841c2a98c676c92d22c"
+    },
+    {
+      "offset": 25989132,
+      "length": 28700,
+      "old_sha256": "c4e370f662b61e011d60704208e75948746337d6fda87a7340a824c161725af5",
+      "new_sha256": "52cf780af81cb0556282bf26bdd0d0670c3cca56a15c9953c5b4f38ec4dddc77"
+    },
+    {
+      "offset": 26149424,
+      "length": 30312,
+      "old_sha256": "7a4b6f7a60ee71461ffaf616a1807e05f7503f38d2491115a821d7c6a3425b67",
+      "new_sha256": "cd88fe953446be2b35001a16e357ae70a5931e70f5bd5f80f8adb6f34b1183a0"
+    },
+    {
+      "offset": 27525540,
+      "length": 30760,
+      "old_sha256": "37b537f8ec5285c2cd6f7c19474880c268044c0aebe45789a913d6391f6db144",
+      "new_sha256": "0dd6804e6b375f99f290eafbe0baa94fd9eaae2c68fb30ef2ade272e43267026"
+    },
+    {
+      "offset": 28396992,
+      "length": 62852,
+      "old_sha256": "9ac7cd8819f49f440b9fc2a34fa377c3918f3de083ba725bf8b5eb85995826cd",
+      "new_sha256": "dd0f10f13425394fe6bd336859067083f901685411a413063c3f7bc50c7781d5"
+    }
+  ],
+  "roster": [
+    [
+      120,
+      48,
+      279,
+      187,
+      391,
+      419,
+      282,
+      109
+    ],
+    [
+      135,
+      49,
+      218,
+      142,
+      53,
+      387,
+      261,
+      392
+    ],
+    [
+      145,
+      50,
+      91,
+      200,
+      405,
+      242,
+      334,
+      103
+    ],
+    [
+      160,
+      51,
+      214,
+      141,
+      434,
+      292,
+      185,
+      574
+    ],
+    [
+      180,
+      52,
+      53,
+      196,
+      521,
+      370,
+      277,
+      269
+    ]
+  ],
+  "trainer_teams": [
+    [
+      [
+        100,
+        45,
+        245,
+        0,
+        458,
+        247,
+        373,
+        634
+      ],
+      [
+        100,
+        46,
+        98,
+        0,
+        646,
+        666,
+        373,
+        253
+      ]
+    ],
+    [
+      [
+        100,
+        45,
+        232,
+        0,
+        242,
+        474,
+        44,
+        528
+      ],
+      [
+        100,
+        46,
+        182,
+        0,
+        556,
+        242,
+        370,
+        185
+      ]
+    ],
+    [
+      [
+        100,
+        46,
+        70,
+        0,
+        238,
+        26,
+        327,
+        391
+      ],
+      [
+        100,
+        47,
+        108,
+        0,
+        247,
+        634,
+        356,
+        325
+      ]
+    ],
+    [
+      [
+        100,
+        46,
+        307,
+        0,
+        545,
+        407,
+        125,
+        325
+      ],
+      [
+        100,
+        47,
+        132,
+        0,
+        369,
+        242,
+        423,
+        524
+      ]
+    ]
+  ],
+  "city_doors": [
+    [
+      9,
+      9
+    ],
+    [
+      19,
+      9
+    ],
+    [
+      32,
+      9
+    ],
+    [
+      12,
+      24
+    ],
+    [
+      35,
+      24
+    ],
+    [
+      17,
+      23
+    ]
+  ],
+  "scope": "Supplemental Kihada City and Higan Gym; League protected, not complete",
+  "verification": {
+    "runtime": "mGBA 0.10.5 native input; cumulative from real Test12 7-badge checkpoint",
+    "parent_save_sha256": "9e8d79ba226344841bbb4c0dedc11068fe56b62098c3c5914a54203a83d11110",
+    "kihada_city": "PASS actual travel from Route614 through 615, Sango, 616, Kihada; six buildings, five NPCs; native east/west/south boundary unchanged",
+    "city_pc": "PASS native healing and return; restored PP and health",
+    "city_mart": "PASS buy menu and exit (pre-final aesthetic refinement; event unchanged in final build)",
+    "city_houses": "PASS all three interior entrances/exits in final build",
+    "gym": "PASS new 32x28 custom arena, collision routes, doors; Higan portrait and field graphics render",
+    "puzzle": "PASS all four lamp interaction flags, all four trainers defeated; persisted across multiple exits and healing",
+    "higan_gate": "PASS denied before lamp and trainer completion; battle allowed after all",
+    "higan_battle": "PASS all five original-species proposed roster defeated normally, no party edits, flags 0x7FC and 0x827 set",
+    "eighth_badge": "PASS all eight flags cold boot; Report displays eight badges; no immediate rematch",
+    "save": "PASS native Report, 131072 bytes, Route617 map3:27 (49,12); all eight badge and puzzle flags; all party healed",
+    "battery_sha256": "feb61bb4282d64e3ecf0baf11fa77c614d8ff20193d73e9e414eae6a566ecb6c",
+    "kamukamu": "PASS previous battle sprite, palette, party and trainer table unchanged",
+    "league": "PASS native Rokusho facade reachable from Route617; guard blocks corrupted lobby; not repaired yet",
+    "remaining": "Full League, legendary, Cosmo climax, further late-route and lamp visual state polish; no TM or official badge name inferred"
+  }
+}
