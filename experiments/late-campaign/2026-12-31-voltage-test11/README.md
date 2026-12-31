@@ -1,0 +1,22 @@
+# Test11 — Kamukamu Gemini reference integration
+
+**Supplemental reconstruction, not recovered original material.** The player supplied the Gemini-generated design sheet for Kamukamu (カムカム). The portrait, overworld design, and team are new, evidence-guided completion work. The original source ROM, six original gyms, map layout/circuits, native species stats and story progression are unchanged. Test10 is retained as a separate exact parent.
+
+## Asset conversion
+- Technical conversion from the supplied 1024×1024 JPEG. The source character was isolated from the presentation background, resampled into 64×64, quantized to source-inspired 15 visible BGR555 colors + transparent index 0, and a few eye/mouth/accent pixels clarified. Native palette and sprite are compressed in the Test10 designated unused portrait slot 0x5D. The original historical portrait payload remains unchanged.
+- The six overworld reference images are reduced into 16×32 indexed field frames; front/back/left and walk variants produce ten frames in the native object ordering. Right facing uses native mirroring. The native palette 0x1103 (purple/yellow/skin), native animations and OAM model are retained. The unused duplicate object graphics lookup 0xE0 is used exclusively by this leader; all other NPC visuals are unmodified. All four facing directions demonstrated during real in-game interaction. Walking frame graphics are installed but a moving Kamukamu is not currently part of the static stage script.
+- The concept is visibly more slender and consistent with the native portraits than the old Test10 hand-drawn interpretation; the game is still limited to original 64×64 pixel cells and 16-color palettes. The private package includes the original user-provided JPG, indexed PNG, all ten field PNGs and converter. Do not treat it as original developer art.
+
+## Verified roster
+1. Voltef Lv44 Electric/Flying, item 243 Assault Vest, moves 373 Air Slash, 400 Discharge, 625 Volt Switch (all three native level-up by Lv44), 435 Aqua Bolt (Water, verified native Hitotsuba trainer set). Move 625 physical/special behavior follows the native ROM, not a modern Pokédex assumption.
+2. Voltock Lv45 **Electric/Fairy**, no item, moves 588/669/86/128; all four supported by native evolution line including Plazun level-up.
+3. Dolmain Lv46 Electric, item401 Shuca Berry, moves 547/85/435/387 from native real trainer George record 398. Not all level-up moves.
+4. Kasoudan Lv48 Electric/Ground, item200 Leftovers (native item), moves 384 Earth Power and 85 Thunderbolt (confirmed by native level-up), 136 High Jump Kick and 157 Rock Slide (previous native trainer record 520 DUMMY, also used without blocking the Test10 battle). The latter two are not confirmed ordinary level-up moves; this is a custom trainer set. The previous all-level-up candidate including 354/495 produced a repeatable menu/input stall after Kasoudan entered in one native battle path; both were removed from the shipped set, and the same exact path was replayed successfully. We do not claim a definitive underlying engine bug for either isolated move. Do not blindly change to later-generation item or move effects.
+
+## QA
+Real six-badge save → two native practice trainer battles → two circuit switches → stage → revised portrait → all four boss Pokémon defeated normally (one Energy Root used, own Voltock fainted to the ace's Earth Power, Melazard finished). No RAM editing or battle engine changes. Native award, exit, Pokémon Center healing, report with 7 badges, 128 KiB cold Continue, circuit persistence and no repeat award. Actual Test10 seven-badge save compatible, and actual four-badge save still blocked. Examined four native facing angles, no clipped text or broken sprite pixels observed in the screenshots. Windows and Android execution not tested independently, mGBA 0.10.5 native cloud mode passed.
+
+## Installation
+Cumulative BPS must be applied ONLY to clean original Japanese 2018-04-01 ROM (SHA1 9245bb00cdea9b963910a3e1d4b9ae1a98c53921), not stacked onto Test10 or English. Drag the original .zip/.gba onto Apply_Voltage_Test.bat or use python apply_guarded.py original.zip. Python 3 required. Builder requires Pillow, SciPy, NumPy for optional JPEG conversion. The private ZIP contains no ROM. Only copied battery data should be used with this isolated test.
+
+Next milestone: Team Cosmo and Phantom Shrine legendary story, then final badge and League. Current 7/8 badges playable (6 native, 1 supplemental), not a full campaign completion.
