@@ -1,0 +1,15 @@
+GEMINI REVIEW — new endgame proposal only. No ROM edits; Test12 unchanged.
+Team: all five native species, five held-item records and 20/20 moves verified against independent 2018 dump at intended levels. Engine effects pending.
+279 Tokoyami (Dark/Ghost) Lv48 item187: 391@29,419@45,282@26,109@31.
+218 Homurosoku (Fire/Ghost) Lv49 item142: 53@43,387@47,261@36,392@1.
+91 Bafott (Steel/Dark) Lv50 item200: 405@31,242@32,334@28,103@48.
+214 Yamikurage (Water/Dark) Lv51 item141: 434@1,292@32,185@16,574@40.
+53 Disasol (Dark) Lv52 item196: 521@49,370@29,277@44,269@13.
+These are native species and moves, but the lineup is a new supplemental proposal, not a recovered roster. Mixed Dark/Ghost gym theme rather than strictly Dark monotype. No difficulty claim without testing.
+
+New mGBA 0.10.5 native traversal from real Test12 seven-badge save:
+Route614 -> 615 (map3:25, at 23,7) -> Sango (3:38 at 27,0) -> 616 (3:34 at 59,10) -> Kihada (3:15 at 47,14).
+Kihada 48x40: blank grass center (24,16), no original city buildings/events. Cold Continue confirmed 128KiB private save at city center. Avoid migrating saves inside any map when its layout is later replaced; use previous Route614 checkpoint instead.
+Kihada boundary legal coordinates: east x47 y13..16; west x0 y17..20; south y39 x22..25. Preserve these connections and exact map dimensions.
+Kihada -> Route617 (3:27 at 49,12) -> Route618 (3:36 at 11,89) -> Rokusho Island (3:9 at 11,39). Reached the existing (native) League-like building facade at (11,8), door (11,6), warped into native lobby map 13:0 at (11,16); the room displays severe broken/incorrect graphics, confirmed after 360 frames. No further battle or League verification, no eighth badge. Lobby warp chain: 13:0(4,1) -> 1:75, (11,16) ->3:9 and (1,14)->13:1. This is native residual data, not a completed League. Repair layout/graphics, add legitimate eight-badge access, validate reversible warps, preserve inherited trainer records. Do not treat inherited Vega rosters as actual Procyon plans.
+Next: supplemental Kihada city and gym draft with native tiles, original new leader sprite and puzzle; Test13 isolated. Use visual evidence and distinguish new layout from native blank base. 
