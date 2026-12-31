@@ -1,0 +1,1089 @@
+[
+  {
+    "map": [
+      1,
+      39
+    ],
+    "size": [
+      48,
+      22
+    ],
+    "header": "0x313708",
+    "layout": "0x2c847c",
+    "section": "0x84",
+    "events": "NULL",
+    "connections": "0x0",
+    "tile_sha256": "b0489ec048d6ed61a34f0fe4e5d5150be93116422718a231df2978dac38fe556",
+    "unchanged_in_test14": true,
+    "warp_candidates": [
+      {
+        "x": 29,
+        "y": 5,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 526,
+        "reachable_warp_tiles": [
+          [
+            13,
+            6
+          ],
+          [
+            40,
+            11
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 13,
+        "y": 6,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 526,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            40,
+            11
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 38,
+        "y": 9,
+        "behavior": "0x84",
+        "tile": "0x6cd",
+        "reachable_cells": 527,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            40,
+            11
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 9,
+        "y": 11,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 567,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            40,
+            11
+          ],
+          [
+            31,
+            15
+          ],
+          [
+            7,
+            17
+          ]
+        ]
+      },
+      {
+        "x": 40,
+        "y": 11,
+        "behavior": "0x65",
+        "tile": "0x3287",
+        "reachable_cells": 526,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 31,
+        "y": 15,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 526,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            40,
+            11
+          ]
+        ]
+      },
+      {
+        "x": 7,
+        "y": 17,
+        "behavior": "0x65",
+        "tile": "0x3287",
+        "reachable_cells": 567,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            40,
+            11
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "map": [
+      1,
+      40
+    ],
+    "size": [
+      51,
+      22
+    ],
+    "header": "0x313724",
+    "layout": "0x2c8d64",
+    "section": "0x84",
+    "events": "NULL",
+    "connections": "0x0",
+    "tile_sha256": "16ca321fcc720e43ef55edfff27c8eba6b99c51691afe0172cc0163020939ac5",
+    "unchanged_in_test14": true,
+    "warp_candidates": [
+      {
+        "x": 29,
+        "y": 5,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 430,
+        "reachable_warp_tiles": [
+          [
+            3,
+            13
+          ],
+          [
+            39,
+            13
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 13,
+        "y": 6,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 473,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            39,
+            13
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 16,
+        "y": 6,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 467,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            39,
+            13
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 9,
+        "y": 11,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 467,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            39,
+            13
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 3,
+        "y": 13,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 430,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            39,
+            13
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 39,
+        "y": 13,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 430,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 22,
+        "y": 15,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 430,
+        "reachable_warp_tiles": [
+          [
+            29,
+            5
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            39,
+            13
+          ],
+          [
+            31,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 31,
+        "y": 15,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 15,
+        "reachable_warp_tiles": []
+      }
+    ]
+  },
+  {
+    "map": [
+      1,
+      41
+    ],
+    "size": [
+      45,
+      22
+    ],
+    "header": "0x313740",
+    "layout": "0x2c9544",
+    "section": "0x84",
+    "events": "NULL",
+    "connections": "0x0",
+    "tile_sha256": "da3625d03a69ac64eb3ac611a1648bedb213d3d664863d97031d36f314785a73",
+    "unchanged_in_test14": true,
+    "warp_candidates": [
+      {
+        "x": 4,
+        "y": 5,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 7,
+        "reachable_warp_tiles": []
+      },
+      {
+        "x": 16,
+        "y": 6,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 522,
+        "reachable_warp_tiles": [
+          [
+            3,
+            13
+          ],
+          [
+            39,
+            13
+          ],
+          [
+            22,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 3,
+        "y": 13,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 5,
+        "reachable_warp_tiles": []
+      },
+      {
+        "x": 39,
+        "y": 13,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 522,
+        "reachable_warp_tiles": [
+          [
+            16,
+            6
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            22,
+            15
+          ]
+        ]
+      },
+      {
+        "x": 22,
+        "y": 15,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 522,
+        "reachable_warp_tiles": [
+          [
+            16,
+            6
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            39,
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "map": [
+      1,
+      62
+    ],
+    "size": [
+      38,
+      35
+    ],
+    "header": "0x31398c",
+    "layout": "0x2d0f68",
+    "section": "0x84",
+    "events": "NULL",
+    "connections": "0x0",
+    "tile_sha256": "246082bc3b13acb7fb7c1ff68c339f3ce020a44ddd2a9cb5448574a6940b9f93",
+    "unchanged_in_test14": true,
+    "warp_candidates": [
+      {
+        "x": 4,
+        "y": 5,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 720,
+        "reachable_warp_tiles": [
+          [
+            27,
+            7
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            20,
+            27
+          ]
+        ]
+      },
+      {
+        "x": 27,
+        "y": 7,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 720,
+        "reachable_warp_tiles": [
+          [
+            4,
+            5
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            20,
+            27
+          ]
+        ]
+      },
+      {
+        "x": 13,
+        "y": 16,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 720,
+        "reachable_warp_tiles": [
+          [
+            4,
+            5
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            20,
+            27
+          ]
+        ]
+      },
+      {
+        "x": 30,
+        "y": 24,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 720,
+        "reachable_warp_tiles": [
+          [
+            4,
+            5
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            20,
+            27
+          ]
+        ]
+      },
+      {
+        "x": 20,
+        "y": 27,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 720,
+        "reachable_warp_tiles": [
+          [
+            4,
+            5
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            30,
+            24
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "map": [
+      2,
+      55
+    ],
+    "size": [
+      30,
+      100
+    ],
+    "header": "0x31463c",
+    "layout": "0x30fa54",
+    "section": "0x84",
+    "events": "NULL",
+    "connections": "0x0",
+    "tile_sha256": "8c20d4a7b920923d07a32235f1c20773dd6cdb18707bc010bbe33796923b38b7",
+    "unchanged_in_test14": true,
+    "warp_candidates": [
+      {
+        "x": 23,
+        "y": 7,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 638,
+        "reachable_warp_tiles": [
+          [
+            16,
+            27
+          ],
+          [
+            14,
+            56
+          ]
+        ]
+      },
+      {
+        "x": 9,
+        "y": 16,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 629,
+        "reachable_warp_tiles": [
+          [
+            16,
+            69
+          ],
+          [
+            9,
+            90
+          ]
+        ]
+      },
+      {
+        "x": 26,
+        "y": 24,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 435,
+        "reachable_warp_tiles": [
+          [
+            15,
+            83
+          ],
+          [
+            23,
+            93
+          ]
+        ]
+      },
+      {
+        "x": 16,
+        "y": 27,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 638,
+        "reachable_warp_tiles": [
+          [
+            23,
+            7
+          ],
+          [
+            14,
+            56
+          ]
+        ]
+      },
+      {
+        "x": 14,
+        "y": 56,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 638,
+        "reachable_warp_tiles": [
+          [
+            23,
+            7
+          ],
+          [
+            16,
+            27
+          ]
+        ]
+      },
+      {
+        "x": 16,
+        "y": 69,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 629,
+        "reachable_warp_tiles": [
+          [
+            9,
+            16
+          ],
+          [
+            9,
+            90
+          ]
+        ]
+      },
+      {
+        "x": 15,
+        "y": 83,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 435,
+        "reachable_warp_tiles": [
+          [
+            26,
+            24
+          ],
+          [
+            23,
+            93
+          ]
+        ]
+      },
+      {
+        "x": 9,
+        "y": 90,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 629,
+        "reachable_warp_tiles": [
+          [
+            9,
+            16
+          ],
+          [
+            16,
+            69
+          ]
+        ]
+      },
+      {
+        "x": 23,
+        "y": 93,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 435,
+        "reachable_warp_tiles": [
+          [
+            26,
+            24
+          ],
+          [
+            15,
+            83
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "map": [
+      3,
+      64
+    ],
+    "size": [
+      24,
+      80
+    ],
+    "header": "0x314dc8",
+    "layout": "0x2f7ff4",
+    "section": "0x84",
+    "events": "NULL",
+    "connections": "0x0",
+    "tile_sha256": "6377bcc265e2f12cd8e9361b77e72660ad654f491c571294bf2e995dd4d28d3b",
+    "unchanged_in_test14": true,
+    "warp_candidates": [
+      {
+        "x": 18,
+        "y": 9,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 924,
+        "reachable_warp_tiles": [
+          [
+            12,
+            17
+          ],
+          [
+            11,
+            38
+          ],
+          [
+            13,
+            51
+          ],
+          [
+            12,
+            65
+          ],
+          [
+            6,
+            72
+          ],
+          [
+            20,
+            75
+          ]
+        ]
+      },
+      {
+        "x": 12,
+        "y": 17,
+        "behavior": "0x61",
+        "tile": "0x3285",
+        "reachable_cells": 924,
+        "reachable_warp_tiles": [
+          [
+            18,
+            9
+          ],
+          [
+            11,
+            38
+          ],
+          [
+            13,
+            51
+          ],
+          [
+            12,
+            65
+          ],
+          [
+            6,
+            72
+          ],
+          [
+            20,
+            75
+          ]
+        ]
+      },
+      {
+        "x": 11,
+        "y": 38,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 924,
+        "reachable_warp_tiles": [
+          [
+            18,
+            9
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            13,
+            51
+          ],
+          [
+            12,
+            65
+          ],
+          [
+            6,
+            72
+          ],
+          [
+            20,
+            75
+          ]
+        ]
+      },
+      {
+        "x": 13,
+        "y": 51,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 924,
+        "reachable_warp_tiles": [
+          [
+            18,
+            9
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            11,
+            38
+          ],
+          [
+            12,
+            65
+          ],
+          [
+            6,
+            72
+          ],
+          [
+            20,
+            75
+          ]
+        ]
+      },
+      {
+        "x": 12,
+        "y": 65,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 924,
+        "reachable_warp_tiles": [
+          [
+            18,
+            9
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            11,
+            38
+          ],
+          [
+            13,
+            51
+          ],
+          [
+            6,
+            72
+          ],
+          [
+            20,
+            75
+          ]
+        ]
+      },
+      {
+        "x": 6,
+        "y": 72,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 924,
+        "reachable_warp_tiles": [
+          [
+            18,
+            9
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            11,
+            38
+          ],
+          [
+            13,
+            51
+          ],
+          [
+            12,
+            65
+          ],
+          [
+            20,
+            75
+          ]
+        ]
+      },
+      {
+        "x": 20,
+        "y": 75,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 209,
+        "reachable_warp_tiles": []
+      }
+    ]
+  },
+  {
+    "map": [
+      3,
+      65
+    ],
+    "size": [
+      144,
+      20
+    ],
+    "header": "0x314de4",
+    "layout": "0x2f9698",
+    "section": "0x84",
+    "events": "NULL",
+    "connections": "0x0",
+    "tile_sha256": "b77fbfa017a5c42d54dd6b659a45205711213d86b3b5a83520336a4471dde9bb",
+    "unchanged_in_test14": true,
+    "warp_candidates": [
+      {
+        "x": 56,
+        "y": 6,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 244,
+        "reachable_warp_tiles": []
+      },
+      {
+        "x": 50,
+        "y": 14,
+        "behavior": "0x61",
+        "tile": "0x3297",
+        "reachable_cells": 1482,
+        "reachable_warp_tiles": [
+          [
+            56,
+            6
+          ]
+        ]
+      }
+    ]
+  }
+]
