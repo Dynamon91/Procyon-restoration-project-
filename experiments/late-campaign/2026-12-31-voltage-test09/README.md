@@ -1,0 +1,14 @@
+# Procyon restoration — Test 09: Voltage return
+**Experimental supplement, not a recovered developer build.** The original April 1, 2018 Japanese ROM contains the Hashibami sign naming Kamukamu (カムカム), the guide saying the leaders are touring, the Voltage fan club and dialogue identifying an Electric gym. With all six originally available badges, the entrance still does not open. Test09 preserves Test08 as its exact parent and leaves the English translation branch unchanged.
+
+This prototype implements a return dialogue and actual native Gym Leader battle. The arena uses original fan-club floor and tiles as a **temporary interior**, not a recovered gym map. The portrait and overworld sprite are placeholders from built-in graphics. The battle roster is proposed, not recovered: Iralairan (163) Lv44, Voltock (102) Lv45, Byakuga (129) Lv46, and Kasoudan (396) Lv48. Romanizations are provisional. The individual species and move IDs are native; the combination and levels are supplemental. The original seventh badge slot (flag 0x824) is used; its final name, art, reward TM, and puzzle are not established. The eighth badge remains locked.
+
+## Verified in mGBA 0.10.5, native controls
+- Earlier four-badge battery: original tour dialogue, gate remained closed (position 29,35); no new flags set.
+- Six-badge battery: return dialogue, guide clears immediately; original city warp opens the provisional room; all 4 opponents fought normally; victory awarded the seventh badge with no RAM edits, cheats or changes to original rewards/difficulty.
+- Exited, healed at the normal Pokémon Center, Report shows 7 badges; 128 KiB battery saved and cold-continued. Flags 0x820–0x826 true, 0x827 false. Re-entered gym and post-victory dialogue appeared, no repeat award or battle.
+- Existing trainer table 744 records preserved; new trainer 744 appended, 22 active base references repointed. City event table cloned, original NPCs/warps retained; only Hashibami gym room rebuilt. The earlier failed water-tiles candidate was discarded, not shipped.
+- The prototype is not a full campaign restoration. Next: proper Electric-gym puzzle, trainers, provisional badge/reward identity from available evidence; then the legendary arc and eighth gym, Victory Road and League. Do not treat inherited FireRed/Vega assets as original Setoguni plans.
+
+## Install privately
+Apply the cumulative BPS only to the clean original Japanese 2018-04-01 ROM (SHA-1 9245bb00cdea9b963910a3e1d4b9ae1a98c53921). Do not stack on English/Test08. Windows: drag your original .gba or .zip onto Apply_Voltage_Test.bat (requires Python 3); or `python apply_guarded.py your-original.zip`. Use a separate copied test battery, not your original save. This archive intentionally has no ROM. The 7-badge checkpoint save is private test data for Test09 only.
