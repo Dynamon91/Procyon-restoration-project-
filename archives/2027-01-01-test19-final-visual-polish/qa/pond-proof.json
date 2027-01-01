@@ -1,0 +1,25 @@
+{
+  "parent_sha256": "f29a2d40d0217c1df4d58fdd7215e11a777b004ead0902f213a4213690a564ff",
+  "target_sha256": "09836796a2803698d103e46d6f188151a3006761bd36a89be7282dff44b745b7",
+  "map": [
+    3,
+    36
+  ],
+  "water_cells": 37,
+  "changed_cosmetic_water_cells": 22,
+  "same_attributes": "15040022",
+  "new_meta_ids": {
+    "(288, True)": 640,
+    "(289, True)": 641,
+    "(288, False)": 642,
+    "(291, False)": 643,
+    "(291, True)": 644,
+    "(304, False)": 645,
+    "(297, False)": 646,
+    "(300, False)": 647,
+    "(304, True)": 648,
+    "(305, True)": 649,
+    "(289, False)": 650
+  },
+  "native_primary_graphics_only": true
+}

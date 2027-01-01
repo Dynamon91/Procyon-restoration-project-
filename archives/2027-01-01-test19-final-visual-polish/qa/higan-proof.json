@@ -1,0 +1,12 @@
+{
+  "parent_sha256": "f87a1397aee3fb556ba2e2dbff866f4628668173ce4fca684a6a6766404c8d65",
+  "target_sha256": "1ae9843d26f592def299c9fc2214a3e0f256f5a6f8e2ec82d509c4b8a05ff9f3",
+  "map": [
+    34,
+    10
+  ],
+  "void_cosmetic_cells": 146,
+  "fog_variants": 6,
+  "wood_bridge_art": true,
+  "floor_geometry_collision_attributes_events_rosters_unchanged": true
+}

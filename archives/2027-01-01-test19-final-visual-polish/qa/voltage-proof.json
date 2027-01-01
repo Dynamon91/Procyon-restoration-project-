@@ -1,0 +1,13 @@
+{
+  "parent_sha256": "079479009fe5c8ffa54a0bb28a0fec17b160578b818400e16e8421e977bd952d",
+  "target_sha256": "96ddad2ffba221ffacf1ef055b6829e7d67cc1af67c3f0a3466fb8dc27791063",
+  "map": [
+    11,
+    3
+  ],
+  "new_tiles": 22,
+  "changed_cosmetic_cells": 6,
+  "private_factory_tileset": true,
+  "native_switch_metatiles_preserved": true,
+  "collision_attributes_layout_events_rosters_preserved": true
+}

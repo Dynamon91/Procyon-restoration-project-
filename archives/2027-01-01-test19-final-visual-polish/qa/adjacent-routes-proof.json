@@ -1,0 +1,181 @@
+{
+  "parent_sha256": "d5c0ee810d4e60f0211e95e5d2bf4570f5491160153af6a6d227947bbed6e5d8",
+  "target_sha256": "f87a1397aee3fb556ba2e2dbff866f4628668173ce4fca684a6a6766404c8d65",
+  "maps": [
+    {
+      "map": [
+        3,
+        25
+      ],
+      "dimensions": [
+        24,
+        40
+      ],
+      "path_cells": 164,
+      "full_native_trees": 55,
+      "flowers": 8,
+      "placeholder_shrub_fixes": 0,
+      "critical_endpoints": [
+        [
+          9,
+          39
+        ],
+        [
+          10,
+          39
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          23,
+          8
+        ]
+      ],
+      "reachable": 692,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 488
+    },
+    {
+      "map": [
+        3,
+        28
+      ],
+      "dimensions": [
+        90,
+        24
+      ],
+      "path_cells": 404,
+      "full_native_trees": 121,
+      "flowers": 5,
+      "placeholder_shrub_fixes": 4,
+      "critical_endpoints": [
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          43,
+          0
+        ],
+        [
+          44,
+          0
+        ],
+        [
+          89,
+          12
+        ],
+        [
+          89,
+          13
+        ]
+      ],
+      "reachable": 1576,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 1113
+    },
+    {
+      "map": [
+        3,
+        38
+      ],
+      "dimensions": [
+        40,
+        36
+      ],
+      "path_cells": 212,
+      "full_native_trees": 82,
+      "flowers": 10,
+      "placeholder_shrub_fixes": 2,
+      "critical_endpoints": [
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          28,
+          0
+        ]
+      ],
+      "reachable": 1051,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 689
+    },
+    {
+      "map": [
+        3,
+        43
+      ],
+      "dimensions": [
+        24,
+        40
+      ],
+      "path_cells": 196,
+      "full_native_trees": 56,
+      "flowers": 11,
+      "placeholder_shrub_fixes": 3,
+      "critical_endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          23,
+          30
+        ],
+        [
+          23,
+          31
+        ]
+      ],
+      "reachable": 690,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 523
+    },
+    {
+      "map": [
+        3,
+        1
+      ],
+      "dimensions": [
+        48,
+        40
+      ],
+      "path_cells": 172,
+      "full_native_trees": 113,
+      "flowers": 8,
+      "placeholder_shrub_fixes": 0,
+      "critical_endpoints": [
+        [
+          25,
+          39
+        ],
+        [
+          26,
+          39
+        ]
+      ],
+      "reachable": 1384,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 858
+    }
+  ]
+}

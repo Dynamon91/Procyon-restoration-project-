@@ -1,0 +1,13 @@
+{
+  "parent_sha256": "96ddad2ffba221ffacf1ef055b6829e7d67cc1af67c3f0a3466fb8dc27791063",
+  "target_sha256": "8d5e64c180510144702fa11ce8f6dabc3f8e2c75daad7e9a9ac531027051016b",
+  "map": [
+    1,
+    61
+  ],
+  "seal_cells": 12,
+  "new_tiles": 45,
+  "original_floor_tiles_preserved_under_engraving": true,
+  "geometry_collision_attributes_warps_scripts_preserved": true,
+  "reference": "2019 pale circular floor motif; supplemental interpretation, no legendary identity claimed"
+}

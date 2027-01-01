@@ -1,0 +1,18 @@
+{
+  "map": [
+    13,
+    0
+  ],
+  "parent_sha256": "b66196dfbd0a619d1784ba18041736353f22c668e276a82fbbadbced95a8c467",
+  "target_sha256": "274b3ac735423eb97477d0a6fedca97a649e019b6af7443d435d92d6b22193c1",
+  "changed_grid_cells": 8,
+  "new_tiles": 31,
+  "four_emblems": [
+    "Leaf",
+    "Venom",
+    "Steel",
+    "Flame"
+  ],
+  "collision_and_elevation": "identical",
+  "map_header_layout_events": "identical"
+}

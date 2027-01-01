@@ -1,0 +1,28 @@
+{
+  "parent_sha256": "1ae9843d26f592def299c9fc2214a3e0f256f5a6f8e2ec82d509c4b8a05ff9f3",
+  "target_sha256": "079479009fe5c8ffa54a0bb28a0fec17b160578b818400e16e8421e977bd952d",
+  "rooms": [
+    {
+      "map": [
+        34,
+        12
+      ],
+      "native_layout_index": 6,
+      "prior_layout_index": 11,
+      "visibility_only": "existing entire native 11x9 household",
+      "collision_unchanged": true,
+      "three_warp_tile_attributes_exact": true
+    },
+    {
+      "map": [
+        34,
+        13
+      ],
+      "native_layout_index": 7,
+      "prior_layout_index": 11,
+      "visibility_only": "existing entire native 11x9 household",
+      "collision_unchanged": true,
+      "three_warp_tile_attributes_exact": true
+    }
+  ]
+}

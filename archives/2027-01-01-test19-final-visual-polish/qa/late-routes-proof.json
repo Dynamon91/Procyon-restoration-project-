@@ -1,0 +1,146 @@
+{
+  "parent_sha256": "e45f3dd19078e72e07817089dc6719a10bdeac46e9c92c54539c19065fec9c91",
+  "target_sha256": "f29a2d40d0217c1df4d58fdd7215e11a777b004ead0902f213a4213690a564ff",
+  "maps": [
+    {
+      "map": [
+        3,
+        27
+      ],
+      "dimensions": [
+        50,
+        20
+      ],
+      "path_cells": 220,
+      "full_native_trees": 58,
+      "flowers": 3,
+      "placeholder_shrub_fixes": 8,
+      "critical_endpoints": [
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          49,
+          12
+        ],
+        [
+          49,
+          13
+        ]
+      ],
+      "reachable": 689,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 551
+    },
+    {
+      "map": [
+        3,
+        30
+      ],
+      "dimensions": [
+        24,
+        120
+      ],
+      "path_cells": 528,
+      "full_native_trees": 132,
+      "flowers": 29,
+      "placeholder_shrub_fixes": 0,
+      "critical_endpoints": [
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          119
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          119
+        ]
+      ],
+      "reachable": 2209,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 1325
+    },
+    {
+      "map": [
+        3,
+        34
+      ],
+      "dimensions": [
+        60,
+        24
+      ],
+      "path_cells": 240,
+      "full_native_trees": 78,
+      "flowers": 6,
+      "placeholder_shrub_fixes": 3,
+      "critical_endpoints": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          59,
+          10
+        ],
+        [
+          59,
+          11
+        ]
+      ],
+      "reachable": 1026,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 686
+    },
+    {
+      "map": [
+        3,
+        36
+      ],
+      "dimensions": [
+        30,
+        90
+      ],
+      "path_cells": 408,
+      "full_native_trees": 126,
+      "flowers": 22,
+      "placeholder_shrub_fixes": 0,
+      "critical_endpoints": [
+        [
+          11,
+          89
+        ],
+        [
+          12,
+          89
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "reachable": 2070,
+      "all_connections_events_encounters_unchanged": true,
+      "changed_cells": 1162
+    }
+  ]
+}
