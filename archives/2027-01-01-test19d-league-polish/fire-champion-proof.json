@@ -1,0 +1,20 @@
+{
+  "parent_sha256": "e530378ff7111367c7c3fbebace58028a0b0055ffbf0e9f956a837533d1689a5",
+  "target_sha256": "e45f3dd19078e72e07817089dc6719a10bdeac46e9c92c54539c19065fec9c91",
+  "rooms": [
+    {
+      "room": 78,
+      "new_8px_tiles": 16,
+      "changed_cosmetic_cells": 33,
+      "new_metatiles": 8,
+      "geometry_warps_events_unchanged": true
+    },
+    {
+      "room": 79,
+      "new_8px_tiles": 24,
+      "changed_cosmetic_cells": 4,
+      "new_metatiles": 2,
+      "geometry_warps_events_unchanged": true
+    }
+  ]
+}
