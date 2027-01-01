@@ -1,0 +1,32 @@
+from walk import *
+from pathlib import Path
+importbattery(Path('test19e/47-eight-route618.sav'))
+run(180);run(8,'START');run(90);run(8,'A');run(250);run(8,'START');run(90);run(8,'A');run(250);run(8,'A');run(250)
+assert pos()==(11,89,3,36)
+run(16,'D');run(16)
+def walkto(tx,ty,g,n):
+ for _ in range(250):
+  x,y,gg,nn=pos()
+  if (gg,nn)!=(g,n) or (x,y)==(tx,ty):return
+  s=route(g,n,x,y,tx,ty,set());assert s,(pos(),tx,ty,dynamic(g,n))
+  run(16,s[0]);run(8)
+ raise Exception(pos())
+walkto(49,12,3,27);run(16,'R');run(16);assert pos()[2:]==(3,15)
+walkto(32,10,3,15);run(16,'U');run(100);assert pos()[2:]==(34,10)
+run(16,'U');run(8)
+walkto(11,12,34,10);screenshot('test20/higan-left-bridge20h.png');assert pos()==(11,12,34,10)
+walkto(20,12,34,10);screenshot('test20/higan-right-bridge20h.png');assert pos()==(20,12,34,10)
+walkto(15,6,34,10);screenshot('test20/higan-stage20h.png');run(8,'U');run(8);run(8,'A');run(120)
+screenshot('test20/higan-talk20h.png')
+for _ in range(5):run(8,'B');run(80)
+walkto(15,25,34,10);run(16,'D');run(100);print('exitstep',pos());run(16,'D');run(100);print('exit',pos());assert pos()[2:]==(3,15)
+print('PASS: native cold eight-badge route, both bridge sides, Higan stage interaction and gym exit')
+run(16,'D');run(8)
+walkto(9,10,3,15);screenshot('test20/kihada-pc20i.png')
+run(16,'U');run(100);assert pos()[2:]==(34,8),pos()
+screenshot('test20/kihada-pc-entry20i.png')
+run(16,'D');run(100);run(16,'D');run(100)
+assert pos()[2:]==(3,15),pos()
+run(16,'D');run(8)
+walkto(13,30,3,15);screenshot('test20/kihada-pond20i.png')
+print('PASS: Kihada PC roof, native PC warp/exit and animated decorative pond')

@@ -1,0 +1,9 @@
+{
+  "room": "1:61",
+  "parent_sha256": "9b1584bbc7d8fabf9c680997577ed4aef093d5a77cc4dae76713dad4200ed96b",
+  "target_sha256": "3e29e444f3f13e49052620e4e53677fdeff5b389a5814d1ee50b40e2f5e7c103",
+  "floor_reconstruction_cells": 12,
+  "new_tiles": 41,
+  "all_native_grid_attr_scripts_warps_unchanged": true,
+  "reference": "visible 2019 pale circular floor motif, supplemental interpretation"
+}

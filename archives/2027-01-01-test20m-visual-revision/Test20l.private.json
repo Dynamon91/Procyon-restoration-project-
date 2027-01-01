@@ -1,0 +1,568 @@
+{
+  "parent_sha256": "3e29e444f3f13e49052620e4e53677fdeff5b389a5814d1ee50b40e2f5e7c103",
+  "target_sha256": "4a6d399cea1bfc94d9e3e1ca2d054409d6499f39fa8683084b235e5ac14108b3",
+  "maps": [
+    {
+      "map": [
+        3,
+        1
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            19,
+            14
+          ],
+          "size": [
+            5,
+            4
+          ],
+          "cells": 16
+        },
+        {
+          "type": "light",
+          "at": [
+            31,
+            12
+          ],
+          "size": [
+            5,
+            3
+          ],
+          "cells": 11
+        },
+        {
+          "type": "light",
+          "at": [
+            14,
+            27
+          ],
+          "size": [
+            4,
+            3
+          ],
+          "cells": 8
+        },
+        {
+          "type": "light",
+          "at": [
+            34,
+            26
+          ],
+          "size": [
+            5,
+            4
+          ],
+          "cells": 16
+        },
+        {
+          "type": "flower",
+          "at": [
+            15,
+            17
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        },
+        {
+          "type": "flower",
+          "at": [
+            30,
+            27
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        }
+      ],
+      "changed_cells": 59
+    },
+    {
+      "map": [
+        3,
+        25
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            2,
+            24
+          ],
+          "size": [
+            3,
+            3
+          ],
+          "cells": 9
+        },
+        {
+          "type": "flower",
+          "at": [
+            14,
+            29
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        }
+      ],
+      "changed_cells": 34
+    },
+    {
+      "map": [
+        3,
+        27
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            18,
+            7
+          ],
+          "size": [
+            5,
+            3
+          ],
+          "cells": 11
+        },
+        {
+          "type": "light",
+          "at": [
+            36,
+            7
+          ],
+          "size": [
+            5,
+            3
+          ],
+          "cells": 11
+        },
+        {
+          "type": "flower",
+          "at": [
+            25,
+            15
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        }
+      ],
+      "changed_cells": 26
+    },
+    {
+      "map": [
+        3,
+        28
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            52,
+            7
+          ],
+          "size": [
+            5,
+            3
+          ],
+          "cells": 11
+        },
+        {
+          "type": "flower",
+          "at": [
+            60,
+            16
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        }
+      ],
+      "changed_cells": 299
+    },
+    {
+      "map": [
+        3,
+        30
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            4,
+            13
+          ],
+          "size": [
+            4,
+            4
+          ],
+          "cells": 12
+        },
+        {
+          "type": "light",
+          "at": [
+            16,
+            21
+          ],
+          "size": [
+            4,
+            3
+          ],
+          "cells": 8
+        },
+        {
+          "type": "light",
+          "at": [
+            14,
+            37
+          ],
+          "size": [
+            4,
+            4
+          ],
+          "cells": 12
+        },
+        {
+          "type": "flower",
+          "at": [
+            13,
+            44
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        },
+        {
+          "type": "light",
+          "at": [
+            4,
+            61
+          ],
+          "size": [
+            4,
+            3
+          ],
+          "cells": 8
+        },
+        {
+          "type": "light",
+          "at": [
+            18,
+            76
+          ],
+          "size": [
+            4,
+            4
+          ],
+          "cells": 12
+        },
+        {
+          "type": "flower",
+          "at": [
+            6,
+            87
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        },
+        {
+          "type": "light",
+          "at": [
+            3,
+            104
+          ],
+          "size": [
+            4,
+            4
+          ],
+          "cells": 12
+        },
+        {
+          "type": "light",
+          "at": [
+            16,
+            112
+          ],
+          "size": [
+            4,
+            3
+          ],
+          "cells": 8
+        }
+      ],
+      "changed_cells": 80
+    },
+    {
+      "map": [
+        3,
+        34
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            14,
+            4
+          ],
+          "size": [
+            5,
+            3
+          ],
+          "cells": 11
+        },
+        {
+          "type": "flower",
+          "at": [
+            21,
+            6
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        },
+        {
+          "type": "light",
+          "at": [
+            32,
+            17
+          ],
+          "size": [
+            5,
+            4
+          ],
+          "cells": 16
+        },
+        {
+          "type": "light",
+          "at": [
+            45,
+            6
+          ],
+          "size": [
+            6,
+            3
+          ],
+          "cells": 14
+        },
+        {
+          "type": "flower",
+          "at": [
+            51,
+            15
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        }
+      ],
+      "changed_cells": 49
+    },
+    {
+      "map": [
+        3,
+        36
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            8,
+            11
+          ],
+          "size": [
+            4,
+            3
+          ],
+          "cells": 8
+        },
+        {
+          "type": "light",
+          "at": [
+            3,
+            27
+          ],
+          "size": [
+            5,
+            4
+          ],
+          "cells": 16
+        },
+        {
+          "type": "light",
+          "at": [
+            24,
+            33
+          ],
+          "size": [
+            3,
+            3
+          ],
+          "cells": 9
+        },
+        {
+          "type": "flower",
+          "at": [
+            15,
+            38
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        },
+        {
+          "type": "light",
+          "at": [
+            19,
+            61
+          ],
+          "size": [
+            5,
+            4
+          ],
+          "cells": 16
+        },
+        {
+          "type": "light",
+          "at": [
+            4,
+            64
+          ],
+          "size": [
+            3,
+            3
+          ],
+          "cells": 9
+        },
+        {
+          "type": "flower",
+          "at": [
+            15,
+            77
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        }
+      ],
+      "changed_cells": 66
+    },
+    {
+      "map": [
+        3,
+        38
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            5,
+            30
+          ],
+          "size": [
+            5,
+            3
+          ],
+          "cells": 11
+        },
+        {
+          "type": "flower",
+          "at": [
+            23,
+            20
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        }
+      ],
+      "changed_cells": 15
+    },
+    {
+      "map": [
+        3,
+        43
+      ],
+      "placements": [
+        {
+          "type": "light",
+          "at": [
+            8,
+            5
+          ],
+          "size": [
+            5,
+            4
+          ],
+          "cells": 16
+        },
+        {
+          "type": "light",
+          "at": [
+            14,
+            17
+          ],
+          "size": [
+            4,
+            3
+          ],
+          "cells": 8
+        },
+        {
+          "type": "flower",
+          "at": [
+            10,
+            24
+          ],
+          "size": [
+            3,
+            2
+          ],
+          "cells": 6
+        },
+        {
+          "type": "light",
+          "at": [
+            11,
+            34
+          ],
+          "size": [
+            4,
+            3
+          ],
+          "cells": 8
+        }
+      ],
+      "changed_cells": 36
+    }
+  ],
+  "all_attributes_collision_elevation_event_connections_unchanged": true
+}
