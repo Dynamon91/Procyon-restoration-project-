@@ -1,0 +1,38 @@
+{
+  "parent_sha256": "931e958b9d79f6e0a5875390098de997cfb5b1707d5da0241582de194235952b",
+  "target_sha256": "88424c6cd4578e2f8c0954d980bb3b6c3c136cd52109388f109a8c373b5ba46b",
+  "donors": [
+    "original 7:5 palace carpet/mosaic",
+    "original 6:0 stone/potted plant"
+  ],
+  "maps": [
+    {
+      "map": [
+        1,
+        78
+      ],
+      "new_tiles": 7,
+      "changed_metas": 9,
+      "changed_grid": 0
+    },
+    {
+      "map": [
+        1,
+        79
+      ],
+      "new_tiles": 11,
+      "changed_metas": 8,
+      "changed_grid": 0
+    },
+    {
+      "map": [
+        13,
+        0
+      ],
+      "new_tiles": 17,
+      "changed_metas": 41,
+      "changed_grid": 6
+    }
+  ],
+  "geometry_events_attributes_preserved": true
+}

@@ -1,0 +1,541 @@
+{
+  "test18_sha256": "87137c8cb335c788d6c73619999645267017798d088239e38a4f900d9979a55d",
+  "final_sha256": "8d04ad090c46ebe6546e678d2f516372962c1c4f4d6bd34577b0bd98d9830780",
+  "maps_checked": 38,
+  "five_party_records_and_full_trainer_table_unchanged": true,
+  "native_hof_script_bytes_unchanged": true,
+  "maps": [
+    {
+      "map": [
+        3,
+        1
+      ],
+      "dimensions": [
+        48,
+        40
+      ],
+      "map_grid_changes": 917,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        9
+      ],
+      "dimensions": [
+        24,
+        40
+      ],
+      "map_grid_changes": 266,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        15
+      ],
+      "dimensions": [
+        48,
+        40
+      ],
+      "map_grid_changes": 85,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        25
+      ],
+      "dimensions": [
+        24,
+        40
+      ],
+      "map_grid_changes": 496,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        27
+      ],
+      "dimensions": [
+        50,
+        20
+      ],
+      "map_grid_changes": 577,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        28
+      ],
+      "dimensions": [
+        90,
+        24
+      ],
+      "map_grid_changes": 1164,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        30
+      ],
+      "dimensions": [
+        24,
+        120
+      ],
+      "map_grid_changes": 1405,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        34
+      ],
+      "dimensions": [
+        60,
+        24
+      ],
+      "map_grid_changes": 743,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        36
+      ],
+      "dimensions": [
+        30,
+        90
+      ],
+      "map_grid_changes": 1250,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        38
+      ],
+      "dimensions": [
+        40,
+        36
+      ],
+      "map_grid_changes": 704,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        43
+      ],
+      "dimensions": [
+        24,
+        40
+      ],
+      "map_grid_changes": 559,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        3,
+        6
+      ],
+      "dimensions": [
+        66,
+        55
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        3,
+        33
+      ],
+      "dimensions": [
+        72,
+        20
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        3,
+        14
+      ],
+      "dimensions": [
+        30,
+        30
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        13,
+        0
+      ],
+      "dimensions": [
+        25,
+        18
+      ],
+      "map_grid_changes": 14,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        1,
+        75
+      ],
+      "dimensions": [
+        13,
+        13
+      ],
+      "map_grid_changes": 77,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        1,
+        76
+      ],
+      "dimensions": [
+        13,
+        13
+      ],
+      "map_grid_changes": 101,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        1,
+        77
+      ],
+      "dimensions": [
+        13,
+        13
+      ],
+      "map_grid_changes": 101,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        1,
+        78
+      ],
+      "dimensions": [
+        28,
+        24
+      ],
+      "map_grid_changes": 226,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        1,
+        79
+      ],
+      "dimensions": [
+        13,
+        20
+      ],
+      "map_grid_changes": 59,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        1,
+        80
+      ],
+      "dimensions": [
+        11,
+        13
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        1,
+        59
+      ],
+      "dimensions": [
+        38,
+        35
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        1,
+        60
+      ],
+      "dimensions": [
+        38,
+        38
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        1,
+        61
+      ],
+      "dimensions": [
+        38,
+        35
+      ],
+      "map_grid_changes": 12,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        1,
+        39
+      ],
+      "dimensions": [
+        48,
+        22
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        1,
+        40
+      ],
+      "dimensions": [
+        51,
+        22
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        1,
+        41
+      ],
+      "dimensions": [
+        45,
+        22
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        1,
+        62
+      ],
+      "dimensions": [
+        38,
+        35
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        2,
+        55
+      ],
+      "dimensions": [
+        30,
+        100
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        3,
+        64
+      ],
+      "dimensions": [
+        24,
+        80
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        3,
+        65
+      ],
+      "dimensions": [
+        144,
+        20
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        11,
+        3
+      ],
+      "dimensions": [
+        19,
+        19
+      ],
+      "map_grid_changes": 54,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        34,
+        8
+      ],
+      "dimensions": [
+        20,
+        20
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        34,
+        9
+      ],
+      "dimensions": [
+        11,
+        9
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        34,
+        10
+      ],
+      "dimensions": [
+        32,
+        28
+      ],
+      "map_grid_changes": 756,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": true,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        34,
+        11
+      ],
+      "dimensions": [
+        11,
+        9
+      ],
+      "map_grid_changes": 0,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": true
+    },
+    {
+      "map": [
+        34,
+        12
+      ],
+      "dimensions": [
+        11,
+        9
+      ],
+      "map_grid_changes": 88,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    },
+    {
+      "map": [
+        34,
+        13
+      ],
+      "dimensions": [
+        11,
+        9
+      ],
+      "map_grid_changes": 92,
+      "event_warp_connection_records_preserved": true,
+      "cosmetic_attribute_check": false,
+      "native_grid_unchanged": false
+    }
+  ]
+}

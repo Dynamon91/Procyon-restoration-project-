@@ -1,0 +1,44 @@
+{
+  "parent_sha256": "88424c6cd4578e2f8c0954d980bb3b6c3c136cd52109388f109a8c373b5ba46b",
+  "target_sha256": "8d04ad090c46ebe6546e678d2f516372962c1c4f4d6bd34577b0bd98d9830780",
+  "donors": [
+    "original 1:61 irregular native stone",
+    "original 1:45 metal tread",
+    "original 1:95 panel, control console and machinery"
+  ],
+  "maps": [
+    {
+      "map": [
+        1,
+        75
+      ],
+      "new_tiles": 6,
+      "changed_metas": 57
+    },
+    {
+      "map": [
+        1,
+        76
+      ],
+      "new_tiles": 16,
+      "changed_metas": 39
+    },
+    {
+      "map": [
+        1,
+        77
+      ],
+      "new_tiles": 47,
+      "changed_metas": 44
+    },
+    {
+      "map": [
+        1,
+        78
+      ],
+      "new_tiles": 4,
+      "changed_metas": 31
+    }
+  ],
+  "geometry_attributes_events_preserved": true
+}
