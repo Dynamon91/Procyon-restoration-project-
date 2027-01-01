@@ -1,0 +1,24 @@
+# Pre-English visual polish — ongoing, not final
+2027-01-01. Exact Test18 campaign (all 5 League wins + native HoF/credits) remains immutable. English integration paused until user reviews final graphical pass.
+## Completed first pass: Test19a Rokusho exterior
+- Test18 map snapshot audited: large empty grass bands after previous stray-tree removal, rectangular ponds, repeated flower rows. Facade, stairs, guards, gate and cave mouths already coherent.
+- Added 32 complete native Kokutan 2x3 tree metatile footprints across exterior gardens, no sprite objects and no partial tree fragments. New blocked grass restricted to tree footprints; 563 reachable tiles, all required approaches remain connected. Building, paths, ponds, flowers, 3 warp records and 4 objects byte-exact. Only map 3:9 tile array changed.
+- Actual mGBA cold Continue from legitimate 83-fourth-win-healed 128KiB battery, exited lobby, traversed main approach, both cave approaches, entered and returned from each cave, entered lobby again. Screens at audit/exterior-actual, garden, cave-east/west, cave enter/return, reentered. No altered save. Render audit/exterior-candidate.png; original audit/map-3-9.png (static; not emulator).
+- Exact Test19a SHA256 b66196dfbd0a619d1784ba18041736353f22c668e276a82fbbadbced95a8c467; cumulative BPS 433d01c43c55b5a9f0809f1c048f0ff171ecdcd567a8d3bdd662d79f01202e37, exact guarded rebuild verified. Source base SHA1 9245bb00cdea9b963910a3e1d4b9ae1a98c53921. Rebuild Test19a directly from pristine JP ROM, not stack.
+## Remaining visual checklist
+- [x] Exterior initial landscaping and three doors/caves native round trips.
+- [ ] Exterior final visual details: check border continuity and pond/flower variation, no unnecessary changed collision beyond approved approach, compare to provided green-roof facade reference.
+- [ ] Lobby 13:0: current architecture coherent but thin furnishings and repetitive trophy niches; enrich with native/in-palette panels and seating details without altering collision, nurse/shop/portal.
+- [ ] E4 1:75–78: distinctive themes already readable, but repeating walls and flat single-color apron, identical symmetrical tiny floor patterns, unthemed doorway/entry boundaries, 1:78 extra chambers sparse. Use newly designed 4bpp tile details in private clone; preserve native geometry/grid/attributes/warps and approved rosters. See audit/map-1-75 through 78 and atlas.
+- [ ] Champion 1:79: geometric floor and octagonal base present, improve wide empty upper wall/apron, pillar bases and carpet trim, visual transition into HoF; no geometry change.
+- [ ] HoF 1:80: native room, not recovered new design; preserve architecture and native ceremony. Only conservative palette/material detail if justified, no alteration of script. 
+- [ ] Kihada/Higan and Hashibami/Kamukamu: compare actual references, verify no leftover trees, missing tiles and door approaches; avoid overwriting completed gym/roster/character art. Kihada static map 3:15 now complete trees, streets and six sites (audit).
+- [ ] Phantom Shrine 1:59-61/Cosmo: native 2019 reference-informed surfaces; big black area outside intentional narrow rooms, do not fill inaccessible map. Actual review for poorly detailed chambers; preserve events.
+- [ ] Victory Road seven maps: baseline coherent native cave graphics with recognizable bridges and terrain. Prefer no change to authenticated original stock unless specific visible defect; verify actual transitions and cave access (two exterior entrances already tested), inspect route614/616/617/619 seam.
+- [ ] Final full candidate cumulative BPS, exact changes audit, real native-screen comparisons, 128KiB cold save and Hall of Fame record preservation, guarded rebuild, archive source/docs and private patch. Keep fixture QA distinct from earned campaign; no new English merge until user reviews.
+
+## Test19b — lobby visual pass
+- Actual four unique carved gold medallions correspond to four themed chambers (leaf/poison/steel/fire), low-contrast woven diamond carpet, guidebook and teacups on seating tables. Private static 4bpp layer only; original corridor, gate, nurse/shop, footprint and map attributes unchanged. Eight decorative metatiles substituted with identical attributes, no walkability/elevation or script changes. 
+- Native mGBA cold Continue from legitimate fourth-win 128KiB battery; nurse healed normally, shop inventory visible, portal dialogue then actual entry into 1:75, exterior exit and lobby return; all party data consistent. Actual screenshots separate from full static map. 
+- Target SHA256 274b3ac735423eb97477d0a6fedca97a649e019b6af7443d435d92d6b22193c1.
+- Lobby initial polish complete. Next: E4 and Champion rooms, especially bland lower aprons and repeating ornament rows. Need actual art comparison and QA before moving on.
