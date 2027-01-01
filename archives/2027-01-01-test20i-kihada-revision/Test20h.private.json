@@ -1,0 +1,9 @@
+{
+  "room": "34:10",
+  "parent_sha256": "b9967d65487243ec54e7ab298db5fd47fbe96200f9166f1e08798ed50bfad00d",
+  "target_sha256": "34de5afc0de96b24d7a2562d604880416c728b15b941eb9b8190228db8fcb778",
+  "changed_cells": 756,
+  "new_tiles": 195,
+  "new_metatiles": 68,
+  "geometry_attributes_events_unchanged": true
+}
