@@ -6,7 +6,11 @@ Restore as much of the unfinished Pokémon Procyon as the surviving game data an
 
 Keep the restoration as close to the original as possible. Use surviving sprites, tiles, and music, with no AI-generated graphics. Where original material is missing, clearly label any fan-made additions so players can tell what was recovered and what was created to finish the game.
 
-## Current checkpoint
+## Project on hold (January 2, 2027)
+
+The latest Japanese restoration is **Test21g**, preserved on [the restoration checkpoint branch](https://github.com/Dynamon91/Procyon-restoration-project-/tree/checkpoint/phantom-shrine-test-02). The English v0.20 checkpoint below is a separate, older baseline. No English merge has been made. To resume, follow [AGENTS.md](AGENTS.md) and [Copilot instructions](.github/copilot-instructions.md), obtain the exact private inputs from the owner, and review the [Test21g handoff](https://github.com/Dynamon91/Procyon-restoration-project-/blob/checkpoint/phantom-shrine-test-02/archives/2027-01-01-test21g-native-visuals/README_ITALIANO.txt). Do not apply a Japanese patch to English.
+
+## English v0.20 checkpoint
 
 On December 22, 2026, the v0.20 test campaign reached [“Champion of Rokusho / THE END”](docs/the-end.png) in one continuous run from New Game. The Records Room still recognized the win after restarting mGBA, and the guide returned the player to the lobby. This verifies the existing fan-made ending, not a recovered original ending or a new patch release. No ROM, emulator state, emulator binary, credentials, or personal emulator saves are included.
 
